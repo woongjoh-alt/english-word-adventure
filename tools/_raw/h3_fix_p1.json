@@ -1,0 +1,111 @@
+{ "words": [
+  { "w": "adhere", "p": "ədˈhɪr", "s": "v", "g": "h3", "mo": 3,
+    "k": "들러붙다", "k2": ["고수하다", "지키다"],
+    "e": "The label will not adhere to a wet bottle.", "ek": "그 라벨은 젖은 병에 들러붙지 않는다.",
+    "f": ["adherence n. 고수", "adhesive n. 접착제"], "r": "her", "rk": "붙다" },
+
+  { "w": "bolster", "p": "ˈboʊlstər", "s": "v", "g": "h3", "mo": 3,
+    "k": "강화하다", "k2": ["뒷받침하다"],
+    "e": "New data bolstered his argument about rising sea levels.", "ek": "새로운 자료가 해수면 상승에 관한 그의 주장을 뒷받침했다." },
+
+  { "w": "circumvent", "p": "ˌsɜːrkəmˈvent", "s": "v", "g": "h3", "mo": 3,
+    "k": "우회하다", "k2": ["교묘히 피하다"],
+    "e": "Some firms circumvent the law by moving factories abroad.", "ek": "일부 기업은 공장을 해외로 옮겨 법을 교묘히 피한다.",
+    "f": ["circumvention n. 회피"], "r": "circum", "rk": "둘레" },
+
+  { "w": "deem", "p": "diːm", "s": "v", "g": "h3", "mo": 3,
+    "k": "여기다", "k2": ["간주하다"],
+    "e": "The judge deemed the evidence too weak to use.", "ek": "판사는 그 증거가 쓰기에 너무 약하다고 여겼다." },
+
+  { "w": "devise", "p": "dɪˈvaɪz", "s": "v", "g": "h3", "mo": 3,
+    "k": "고안하다", "k2": ["궁리해 내다"],
+    "e": "They devised a simple way to save rainwater.", "ek": "그들은 빗물을 모으는 간단한 방법을 고안했다.",
+    "f": ["device n. 장치"] },
+
+  { "w": "dwindle", "p": "ˈdwɪndl", "s": "v", "g": "h3", "mo": 3,
+    "k": "점점 줄어들다", "k2": ["쇠퇴하다"],
+    "e": "Our supplies dwindled during the long, cold winter.", "ek": "길고 추운 겨울 동안 우리 물자가 점점 줄어들었다." },
+
+  { "w": "eradicate", "p": "ɪˈrædɪkeɪt", "s": "v", "g": "h3", "mo": 3,
+    "k": "근절하다", "k2": ["뿌리 뽑다"],
+    "e": "Doctors hope to eradicate the disease within ten years.", "ek": "의사들은 십 년 안에 그 병을 근절하기를 바란다.",
+    "f": ["eradication n. 근절"], "r": "radic", "rk": "뿌리" },
+
+  { "w": "hinder", "p": "ˈhɪndər", "s": "v", "g": "h3", "mo": 3,
+    "k": "방해하다", "k2": ["저해하다"],
+    "e": "Heavy fog hindered the rescue team all night.", "ek": "짙은 안개가 밤새 구조대를 방해했다.",
+    "f": ["hindrance n. 장애물"] },
+
+  { "w": "abstain", "p": "əbˈsteɪn", "s": "v", "g": "h3", "mo": 3,
+    "k": "삼가다", "k2": ["기권하다"],
+    "e": "Athletes must abstain from sugary drinks before a match.", "ek": "선수들은 경기 전에 단 음료를 삼가야 한다.",
+    "f": ["abstinence n. 절제"], "r": "tain", "rk": "잡다" },
+
+  { "w": "ponder", "p": "ˈpɑːndər", "s": "v", "g": "h3", "mo": 3,
+    "k": "숙고하다", "k2": ["곰곰이 생각하다"],
+    "e": "She pondered the offer for several quiet days.", "ek": "그녀는 며칠 동안 조용히 그 제안을 숙고했다.",
+    "r": "pond", "rk": "무게를 달다" },
+
+  { "w": "disseminate", "p": "dɪˈsemɪneɪt", "s": "v", "g": "h3", "mo": 3,
+    "k": "퍼뜨리다", "k2": ["유포하다"],
+    "e": "The group disseminated false news through popular apps.", "ek": "그 단체는 인기 앱을 통해 거짓 뉴스를 퍼뜨렸다.",
+    "f": ["dissemination n. 보급"], "r": "semin", "rk": "씨앗" },
+
+  { "w": "ample", "p": "ˈæmpl", "s": "adj", "g": "h3", "mo": 4,
+    "k": "충분한", "k2": ["넓은"],
+    "e": "We had ample time to finish the final exam.", "ek": "우리는 기말 시험을 끝낼 충분한 시간이 있었다.",
+    "f": ["amply adv. 충분히"] },
+
+  { "w": "compatible", "p": "kəmˈpætəbl", "s": "adj", "g": "h3", "mo": 4,
+    "k": "호환되는", "k2": ["양립할 수 있는"],
+    "e": "This charger is compatible with older phone models.", "ek": "이 충전기는 구형 휴대폰 모델과 호환된다.",
+    "f": ["compatibility n. 호환성"], "r": "pat", "rk": "느끼다" },
+
+  { "w": "detrimental", "p": "ˌdetrɪˈmentl", "s": "adj", "g": "h3", "mo": 4,
+    "k": "해로운", "k2": ["불리한"],
+    "e": "Too much screen time is detrimental to deep sleep.", "ek": "지나친 화면 사용 시간은 깊은 잠에 해롭다.",
+    "f": ["detriment n. 손해"] },
+
+  { "w": "dubious", "p": "ˈduːbiəs", "s": "adj", "g": "h3", "mo": 4,
+    "k": "의심스러운", "k2": ["미심쩍어하는"],
+    "e": "The seller made dubious claims about the product.", "ek": "그 판매자는 제품에 대해 의심스러운 주장을 했다.",
+    "r": "du", "rk": "둘" },
+
+  { "w": "formidable", "p": "ˈfɔːrmɪdəbl", "s": "adj", "g": "h3", "mo": 4,
+    "k": "만만찮은", "k2": ["어마어마한"],
+    "e": "The players faced a formidable opponent in the final.", "ek": "선수들은 결승에서 만만찮은 상대와 맞섰다." },
+
+  { "w": "futile", "p": "ˈfjuːtl", "s": "adj", "g": "h3", "mo": 4,
+    "k": "헛된", "k2": ["무익한"],
+    "e": "Arguing with him proved futile after two long hours.", "ek": "두 시간이나 그와 다툰 일은 헛된 것으로 드러났다.",
+    "f": ["futility n. 무익함"] },
+
+  { "w": "mundane", "p": "mʌnˈdeɪn", "s": "adj", "g": "h3", "mo": 4,
+    "k": "평범한", "k2": ["세속적인"],
+    "e": "Machines now handle many mundane office tasks.", "ek": "이제 기계가 많은 평범한 사무 업무를 처리한다.",
+    "r": "mund", "rk": "세상" },
+
+  { "w": "peculiar", "p": "pɪˈkjuːliər", "s": "adj", "g": "h3", "mo": 4,
+    "k": "독특한", "k2": ["기이한", "특유의"],
+    "e": "This bird has a peculiar way of hunting fish.", "ek": "이 새는 물고기를 잡는 독특한 방식을 지녔다.",
+    "f": ["peculiarity n. 특이점"] },
+
+  { "w": "prominent", "p": "ˈprɑːmɪnənt", "s": "adj", "g": "h3", "mo": 4,
+    "k": "저명한", "k2": ["두드러진"],
+    "e": "A prominent scholar opened the international conference.", "ek": "한 저명한 학자가 국제 학술회의를 열었다.",
+    "f": ["prominence n. 명성"], "r": "min", "rk": "튀어나오다" },
+
+  { "w": "robust", "p": "roʊˈbʌst", "s": "adj", "g": "h3", "mo": 4,
+    "k": "튼튼한", "k2": ["탄탄한"],
+    "e": "The study rests on robust scientific evidence.", "ek": "그 연구는 탄탄한 과학적 증거에 기반한다." },
+
+  { "w": "susceptible", "p": "səˈseptəbl", "s": "adj", "g": "h3", "mo": 4,
+    "k": "취약한", "k2": ["영향받기 쉬운"],
+    "e": "Young children are susceptible to this winter virus.", "ek": "어린아이들은 이 겨울 바이러스에 취약하다.",
+    "r": "cept", "rk": "잡다" },
+
+  { "w": "ubiquitous", "p": "juːˈbɪkwɪtəs", "s": "adj", "g": "h3", "mo": 4,
+    "k": "어디에나 있는", "k2": ["아주 흔한"],
+    "e": "Smartphones have become ubiquitous in modern daily life.", "ek": "스마트폰은 현대의 일상에서 어디에나 있게 되었다.",
+    "r": "ubi", "rk": "어디에" }
+] }

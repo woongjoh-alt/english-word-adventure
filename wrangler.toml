@@ -1,0 +1,15 @@
+name = "vocab5"
+pages_build_output_dir = "public"
+compatibility_date = "2026-08-03"
+
+#   npx wrangler kv namespace create VOCAB
+[[kv_namespaces]]
+binding = "VOCAB"
+id = "4ccde8af022444f3a959203bd37e628a"
+
+# 사진에서 단어 목록 읽기 (functions/api/ocr.js). 키를 따로 만들 필요가 없다.
+[ai]
+binding = "AI"
+
+# APP_TOKEN 은 여기에 적지 않는다. 시크릿으로 등록한다.
+#   npx wrangler pages secret put APP_TOKEN

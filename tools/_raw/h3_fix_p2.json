@@ -1,0 +1,181 @@
+{ "words": [
+  { "w": "aptitude", "p": "ˈæptəˌtuːd", "s": "n", "g": "h3", "mo": 5,
+    "k": "적성", "k2": ["소질", "재능"],
+    "e": "She showed a real aptitude for solving math problems.", "ek": "그녀는 수학 문제를 푸는 데 진짜 적성을 보였다.",
+    "f": ["apt adj. ~하기 쉬운"], "r": "apt", "rk": "알맞은" },
+
+  { "w": "affinity", "p": "əˈfɪnəti", "s": "n", "g": "h3", "mo": 5,
+    "k": "친밀감", "k2": ["유사성", "끌림"],
+    "e": "He felt a strange affinity with the old fisherman.", "ek": "그는 그 늙은 어부에게 묘한 친밀감을 느꼈다.",
+    "r": "fin", "rk": "끝, 경계" },
+
+  { "w": "ambivalence", "p": "æmˈbɪvələns", "s": "n", "g": "h3", "mo": 5,
+    "k": "양가감정", "k2": ["망설임"],
+    "e": "Her ambivalence about the offer delayed the final answer.", "ek": "그 제안에 대한 그녀의 양가감정이 최종 답변을 늦췄다.",
+    "f": ["ambivalent adj. 양가적인"], "r": "ambi", "rk": "둘 다" },
+
+  { "w": "apathy", "p": "ˈæpəθi", "s": "n", "g": "h3", "mo": 5,
+    "k": "무관심", "k2": ["냉담"],
+    "e": "Public apathy is a serious threat to any democracy.", "ek": "대중의 무관심은 어떤 민주주의에도 심각한 위협이다.",
+    "f": ["apathetic adj. 무관심한"], "r": "path", "rk": "느낌, 고통" },
+
+  { "w": "demeanor", "p": "dɪˈmiːnər", "s": "n", "g": "h3", "mo": 5,
+    "k": "태도", "k2": ["품행", "몸가짐"],
+    "e": "His calm demeanor kept the whole team from panicking.", "ek": "그의 침착한 태도가 팀 전체를 공황에 빠지지 않게 했다.",
+    "f": ["demean v. 품위를 떨어뜨리다"] },
+
+  { "w": "discretion", "p": "dɪˈskreʃən", "s": "n", "g": "h3", "mo": 5,
+    "k": "재량", "k2": ["신중함", "분별"],
+    "e": "The judge may reduce the fine at her own discretion.", "ek": "판사는 자신의 재량으로 벌금을 줄일 수 있다.",
+    "f": ["discreet adj. 신중한"], "r": "cret", "rk": "가려내다" },
+
+  { "w": "fidelity", "p": "fɪˈdeləti", "s": "n", "g": "h3", "mo": 5,
+    "k": "충실함", "k2": ["정확도", "재현도"],
+    "e": "The film keeps surprising fidelity to the original story.", "ek": "그 영화는 원작에 놀라운 충실함을 유지한다.",
+    "r": "fid", "rk": "믿다" },
+
+  { "w": "futility", "p": "fjuːˈtɪləti", "s": "n", "g": "h3", "mo": 5,
+    "k": "무익함", "k2": ["헛됨"],
+    "e": "He finally saw the futility of arguing with her.", "ek": "그는 마침내 그녀와 말다툼하는 것의 무익함을 깨달았다.",
+    "f": ["futile adj. 헛된"] },
+
+  { "w": "ingenuity", "p": "ˌɪndʒəˈnuːəti", "s": "n", "g": "h3", "mo": 5,
+    "k": "독창성", "k2": ["기발한 재주"],
+    "e": "Human ingenuity turned dry desert land into rich farms.", "ek": "인간의 독창성이 메마른 사막 땅을 비옥한 농장으로 바꿨다.",
+    "f": ["ingenious adj. 기발한"], "r": "gen", "rk": "낳다" },
+
+  { "w": "magnitude", "p": "ˈmæɡnəˌtuːd", "s": "n", "g": "h3", "mo": 5,
+    "k": "규모", "k2": ["중대함", "(지진) 진도"],
+    "e": "Nobody understood the magnitude of the change at first.", "ek": "처음에는 아무도 그 변화의 규모를 이해하지 못했다.",
+    "r": "magn", "rk": "큰" },
+
+  { "w": "mediocrity", "p": "ˌmiːdiˈɑːkrəti", "s": "n", "g": "h3", "mo": 5,
+    "k": "평범함", "k2": ["보통 수준", "범인"],
+    "e": "He feared a quiet life of comfortable mediocrity.", "ek": "그는 안락한 평범함 속의 조용한 삶을 두려워했다.",
+    "f": ["mediocre adj. 그저 그런"] },
+
+  { "w": "reverence", "p": "ˈrevərəns", "s": "n", "g": "h3", "mo": 5,
+    "k": "경외", "k2": ["깊은 존경"],
+    "e": "The villagers treat the ancient tree with deep reverence.", "ek": "마을 사람들은 그 오래된 나무를 깊은 경외로 대한다.",
+    "f": ["revere v. 숭배하다"] },
+
+  { "w": "serenity", "p": "səˈrenəti", "s": "n", "g": "h3", "mo": 5,
+    "k": "평온", "k2": ["고요함"],
+    "e": "A strange serenity filled the room after the storm.", "ek": "폭풍이 지난 뒤 이상한 평온이 방을 채웠다.",
+    "f": ["serene adj. 고요한"] },
+
+  { "w": "tenacity", "p": "təˈnæsəti", "s": "n", "g": "h3", "mo": 5,
+    "k": "끈기", "k2": ["집요함"],
+    "e": "Her tenacity finally won the respect of every rival.", "ek": "그녀의 끈기가 마침내 모든 경쟁자의 존경을 얻었다.",
+    "f": ["tenacious adj. 끈질긴"], "r": "ten", "rk": "붙잡다" },
+
+  { "w": "zeal", "p": "ziːl", "s": "n", "g": "h3", "mo": 5,
+    "k": "열의", "k2": ["열성"],
+    "e": "He defended the new plan with almost religious zeal.", "ek": "그는 거의 종교적인 열의로 새 계획을 옹호했다.",
+    "f": ["zealous adj. 열성적인"] },
+
+  { "w": "connotation", "p": "ˌkɑːnəˈteɪʃən", "s": "n", "g": "h3", "mo": 5,
+    "k": "함축된 의미", "k2": ["뉘앙스"],
+    "e": "The word cheap carries a negative connotation in ads.", "ek": "cheap이라는 말은 광고에서 부정적인 함축 의미를 지닌다.",
+    "f": ["connote v. 함축하다"], "r": "not", "rk": "표시하다" },
+
+  { "w": "contempt", "p": "kənˈtempt", "s": "n", "g": "h3", "mo": 5,
+    "k": "경멸", "k2": ["무시", "법정 모독"],
+    "e": "She looked at the liar with open contempt.", "ek": "그녀는 노골적인 경멸로 그 거짓말쟁이를 바라보았다.",
+    "f": ["contemptuous adj. 경멸하는"] },
+
+  { "w": "dichotomy", "p": "daɪˈkɑːtəmi", "s": "n", "g": "h3", "mo": 5,
+    "k": "이분법", "k2": ["양분", "대립"],
+    "e": "The simple dichotomy between mind and body misleads readers.", "ek": "정신과 몸의 단순한 이분법은 독자를 오도한다.",
+    "r": "tom", "rk": "자르다" },
+
+  { "w": "inertia", "p": "ɪˈnɜːrʃə", "s": "n", "g": "h3", "mo": 5,
+    "k": "관성", "k2": ["무기력", "타성"],
+    "e": "Political inertia kept the old law alive for decades.", "ek": "정치적 타성이 그 낡은 법을 수십 년간 살려 두었다." },
+
+  { "w": "propensity", "p": "prəˈpensəti", "s": "n", "g": "h3", "mo": 5,
+    "k": "성향", "k2": ["경향"],
+    "e": "Young children have a strong propensity to imitate adults.", "ek": "어린아이들은 어른을 흉내 내려는 강한 성향이 있다.",
+    "r": "pens", "rk": "매달다" },
+
+  { "w": "predicament", "p": "prɪˈdɪkəmənt", "s": "n", "g": "h3", "mo": 5,
+    "k": "곤경", "k2": ["난처한 처지"],
+    "e": "She calmly explained her financial predicament to the manager.", "ek": "그녀는 자신의 재정적 곤경을 관리자에게 침착하게 설명했다." },
+
+  { "w": "anomaly", "p": "əˈnɑːməli", "s": "n", "g": "h3", "mo": 5,
+    "k": "이례적인 일", "k2": ["변칙", "이상 현상"],
+    "e": "Scientists must never ignore an anomaly in the data.", "ek": "과학자들은 자료 속 이례적인 값을 결코 무시하면 안 된다.",
+    "f": ["anomalous adj. 이례적인"] },
+
+  { "w": "appreciate", "p": "əˈpriːʃieɪt", "s": "v", "g": "h3", "mo": 6,
+    "k": "감사하다", "k2": ["제대로 이해하다", "가치가 오르다", "감상하다"],
+    "e": "Few readers appreciate how carefully the writer chose words.", "ek": "그 작가가 얼마나 신중히 단어를 골랐는지 아는 독자는 드물다.",
+    "f": ["appreciation n. 감사, 이해"], "r": "preci", "rk": "값" },
+
+  { "w": "hold", "p": "hoʊld", "s": "v", "g": "h3", "mo": 6,
+    "k": "잡다", "k2": ["개최하다", "수용하다", "(견해를) 갖다"],
+    "e": "This hall holds two thousand people at most.", "ek": "이 강당은 최대 이천 명을 수용한다.",
+    "f": ["holder n. 소유자"] },
+
+  { "w": "command", "p": "kəˈmænd", "s": "v", "g": "h3", "mo": 6,
+    "k": "명령하다", "k2": ["장악하다", "내려다보다", "(존경을) 받다"],
+    "e": "The hill commands a wide view of the valley.", "ek": "그 언덕은 계곡의 넓은 전망을 내려다본다.",
+    "f": ["commander n. 지휘관"], "r": "mand", "rk": "맡기다" },
+
+  { "w": "lie", "p": "laɪ", "s": "v", "g": "h3", "mo": 6,
+    "k": "눕다", "k2": ["거짓말하다", "(~에) 있다", "놓여 있다"],
+    "e": "The real problem lies in our own careless habits.", "ek": "진짜 문제는 우리 자신의 부주의한 습관에 있다." },
+
+  { "w": "pitch", "p": "pɪtʃ", "s": "n", "g": "h3", "mo": 6,
+    "k": "음의 높이", "k2": ["경기장", "홍보용 설득", "최고조"],
+    "e": "She raised the pitch of her voice slightly.", "ek": "그녀는 목소리의 높이를 약간 올렸다." },
+
+  { "w": "party", "p": "ˈpɑːrti", "s": "n", "g": "h3", "mo": 6,
+    "k": "정당", "k2": ["일행", "당사자"],
+    "e": "Both parties signed the contract early this morning.", "ek": "양 당사자가 오늘 아침 일찍 계약서에 서명했다." },
+
+  { "w": "pupil", "p": "ˈpjuːpəl", "s": "n", "g": "h3", "mo": 6,
+    "k": "학생", "k2": ["눈동자", "제자"],
+    "e": "The doctor checked the pupils of both eyes.", "ek": "의사가 두 눈의 눈동자를 살펴보았다." },
+
+  { "w": "temple", "p": "ˈtempəl", "s": "n", "g": "h3", "mo": 6,
+    "k": "사원", "k2": ["관자놀이"],
+    "e": "He rubbed his temples to ease the sharp headache.", "ek": "그는 심한 두통을 덜려고 관자놀이를 문질렀다." },
+
+  { "w": "trunk", "p": "trʌŋk", "s": "n", "g": "h3", "mo": 6,
+    "k": "나무의 몸통", "k2": ["코끼리 코", "자동차 짐칸", "몸통"],
+    "e": "Thick vines wrapped around the trunk of the tree.", "ek": "굵은 덩굴이 나무의 몸통을 감고 있었다." },
+
+  { "w": "case", "p": "keɪs", "s": "n", "g": "h3", "mo": 6,
+    "k": "경우", "k2": ["사건", "상자", "환자"],
+    "e": "In that case, we should change the whole plan.", "ek": "그런 경우라면 우리는 계획 전체를 바꿔야 한다." },
+
+  { "w": "draft", "p": "dræft", "s": "n", "g": "h3", "mo": 6,
+    "k": "초안", "k2": ["징집", "외풍"],
+    "e": "He threw away the first draft of his speech.", "ek": "그는 연설문의 첫 초안을 버렸다." },
+
+  { "w": "stroke", "p": "stroʊk", "s": "n", "g": "h3", "mo": 6,
+    "k": "뇌졸중", "k2": ["타격", "붓질", "쓰다듬기"],
+    "e": "Her grandfather slowly recovered from a stroke last winter.", "ek": "그녀의 할아버지는 지난겨울 뇌졸중에서 천천히 회복했다." },
+
+  { "w": "rate", "p": "reɪt", "s": "n", "g": "h3", "mo": 6,
+    "k": "비율", "k2": ["요금", "속도", "평가하다"],
+    "e": "The birth rate has fallen for ten straight years.", "ek": "출생률이 십 년 연속 떨어졌다." },
+
+  { "w": "bar", "p": "bɑːr", "s": "n", "g": "h3", "mo": 6,
+    "k": "막대", "k2": ["술집", "장애물", "금지하다"],
+    "e": "Iron bars covered every window of the old building.", "ek": "쇠막대가 그 낡은 건물의 모든 창을 덮고 있었다." },
+
+  { "w": "story", "p": "ˈstɔːri", "s": "n", "g": "h3", "mo": 6,
+    "k": "이야기", "k2": ["(건물의) 층", "기사"],
+    "e": "Their office sits on the fifth story of the tower.", "ek": "그들의 사무실은 그 탑의 5층에 있다." },
+
+  { "w": "keen", "p": "kiːn", "s": "adj", "g": "h3", "mo": 6,
+    "k": "열망하는", "k2": ["예리한", "강렬한"],
+    "e": "She has a keen eye for very small details.", "ek": "그녀는 아주 작은 세부를 보는 예리한 눈을 지녔다.",
+    "f": ["keenly adv. 예리하게"] },
+
+  { "w": "still", "p": "stɪl", "s": "adv", "g": "h3", "mo": 6,
+    "k": "여전히", "k2": ["가만히 있는", "고요한", "그럼에도"],
+    "e": "He still remembers the smell of her small kitchen.", "ek": "그는 여전히 그녀의 작은 부엌 냄새를 기억한다." }
+] }

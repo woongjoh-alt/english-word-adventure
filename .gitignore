@@ -1,0 +1,17 @@
+node_modules/
+.wrangler/
+.dev.vars
+*.log
+.DS_Store
+Thumbs.db
+
+# tools/_raw 와 tools/_art 는 **일부러 커밋한다.**
+#   _raw  어휘 3,000개의 생성 원본 (48개 json). 이게 없으면 40분짜리 재생성을 다시 해야 한다.
+#   _art  캐릭터 그림 1024px 원본 (38장). public/chars/img 의 WebP 를 다시 뽑을 때 쓴다.
+# 접속 비밀번호는 Cloudflare 시크릿(APP_TOKEN)에만 있고 이 저장소에는 없다.
+
+# Claude Code 작업 파일
+.claude/
+
+# 로컬 개발용 비밀 — 절대 커밋하지 않는다
+.dev.vars

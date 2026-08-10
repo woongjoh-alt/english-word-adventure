@@ -1,0 +1,853 @@
+{
+ "v": 1,
+ "note": "검수 세션 생성. stems 는 단어의 w.r 값과 대응한다. 접미사의 sig 는 품사 신호를 어떻게 쓸지다 — spell 은 철자만 봐도 되고, stem 은 어간이 단어 목록에 있을 때만 쓰며, off 는 쓰지 않는다. acc 는 3,560단어에서 실측한 정확도(%)다. posCode 는 단어의 s 와 바로 비교할 수 있는 코드다 — pos 는 화면에 띄우는 한글이라 s 와 직접 비교하면 절대 안 맞는다.",
+ "sigRule": {
+  "minStem": 3,
+  "skipPhrase": true,
+  "note": "acc·sigN 을 잰 조건이다. 이 두 가지를 안 지키면 값이 달라진다 — 구절을 넣으면 -tion 이 98%(pay attention·call into question 이 phr), 어간 3자 미만을 넣으면 -ize 가 89%(prize·size 가 명사)로 떨어진다. 신호를 쓰는 쪽은 반드시 같은 조건으로 걸러야 한다."
+ },
+ "groups": [
+  {
+   "id": "pos",
+   "stems": [
+    "pos",
+    "pon"
+   ],
+   "kr": "놓다",
+   "latin": "ponere",
+   "n": 14
+  },
+  {
+   "id": "sent",
+   "stems": [
+    "sent",
+    "sens"
+   ],
+   "kr": "느끼다",
+   "latin": "sentire",
+   "n": 11
+  },
+  {
+   "id": "spect",
+   "stems": [
+    "spect"
+   ],
+   "kr": "보다",
+   "latin": "specere",
+   "n": 10
+  },
+  {
+   "id": "tain",
+   "stems": [
+    "tain",
+    "ten"
+   ],
+   "kr": "붙잡다",
+   "latin": "tenere",
+   "n": 9
+  },
+  {
+   "id": "press",
+   "stems": [
+    "press"
+   ],
+   "kr": "누르다",
+   "latin": "premere",
+   "n": 9
+  },
+  {
+   "id": "mit",
+   "stems": [
+    "mit",
+    "miss"
+   ],
+   "kr": "보내다",
+   "latin": "mittere",
+   "n": 10
+  },
+  {
+   "id": "vert",
+   "stems": [
+    "vert",
+    "vers"
+   ],
+   "kr": "돌리다",
+   "latin": "vertere",
+   "n": 8
+  },
+  {
+   "id": "cess",
+   "stems": [
+    "cess",
+    "ced"
+   ],
+   "kr": "가다",
+   "latin": "cedere",
+   "n": 8
+  },
+  {
+   "id": "tend",
+   "stems": [
+    "tend",
+    "tens"
+   ],
+   "kr": "뻗다",
+   "latin": "tendere",
+   "n": 7
+  },
+  {
+   "id": "scrib",
+   "stems": [
+    "scrib",
+    "script"
+   ],
+   "kr": "쓰다",
+   "latin": "scribere",
+   "n": 7
+  },
+  {
+   "id": "ject",
+   "stems": [
+    "ject",
+    "jac"
+   ],
+   "kr": "던지다",
+   "latin": "jacere",
+   "n": 8
+  },
+  {
+   "id": "vis",
+   "stems": [
+    "vis"
+   ],
+   "kr": "보다",
+   "latin": "videre",
+   "n": 7
+  },
+  {
+   "id": "mot",
+   "stems": [
+    "mot"
+   ],
+   "kr": "움직이다",
+   "latin": "movere",
+   "n": 8
+  },
+  {
+   "id": "rupt",
+   "stems": [
+    "rupt"
+   ],
+   "kr": "깨다",
+   "latin": "rumpere",
+   "n": 7
+  },
+  {
+   "id": "form",
+   "stems": [
+    "form"
+   ],
+   "kr": "모양을 만들다",
+   "latin": "forma",
+   "n": 8
+  },
+  {
+   "id": "sist",
+   "stems": [
+    "sist"
+   ],
+   "kr": "서다",
+   "latin": "sistere",
+   "n": 9
+  },
+  {
+   "id": "cept",
+   "stems": [
+    "cept",
+    "cap"
+   ],
+   "kr": "잡다",
+   "latin": "capere",
+   "n": 8
+  },
+  {
+   "id": "fer",
+   "stems": [
+    "fer",
+    "lat"
+   ],
+   "kr": "나르다",
+   "latin": "ferre",
+   "n": 7
+  },
+  {
+   "id": "act",
+   "stems": [
+    "act"
+   ],
+   "kr": "행하다",
+   "latin": "agere",
+   "n": 8
+  },
+  {
+   "id": "serv",
+   "stems": [
+    "serv"
+   ],
+   "kr": "지키다",
+   "latin": "servare",
+   "n": 6
+  },
+  {
+   "id": "fin",
+   "stems": [
+    "fin"
+   ],
+   "kr": "끝",
+   "latin": "finis",
+   "n": 6
+  },
+  {
+   "id": "gen",
+   "stems": [
+    "gen"
+   ],
+   "kr": "낳다",
+   "latin": "genus",
+   "n": 6
+  },
+  {
+   "id": "leg",
+   "stems": [
+    "leg"
+   ],
+   "kr": "고르다",
+   "latin": "lex/legere",
+   "n": 6
+  },
+  {
+   "id": "voc",
+   "stems": [
+    "voc"
+   ],
+   "kr": "목소리",
+   "latin": "vocare",
+   "n": 5
+  },
+  {
+   "id": "duc",
+   "stems": [
+    "duc"
+   ],
+   "kr": "이끌다",
+   "latin": "ducere",
+   "n": 6
+  },
+  {
+   "id": "dict",
+   "stems": [
+    "dict"
+   ],
+   "kr": "말하다",
+   "latin": "dicere",
+   "n": 5
+  },
+  {
+   "id": "tract",
+   "stems": [
+    "tract"
+   ],
+   "kr": "끌다",
+   "latin": "trahere",
+   "n": 5
+  },
+  {
+   "id": "ven",
+   "stems": [
+    "ven"
+   ],
+   "kr": "오다",
+   "latin": "venire",
+   "n": 5
+  },
+  {
+   "id": "pel",
+   "stems": [
+    "pel"
+   ],
+   "kr": "밀다",
+   "latin": "pellere",
+   "n": 5
+  },
+  {
+   "id": "lect",
+   "stems": [
+    "lect"
+   ],
+   "kr": "읽다",
+   "latin": "legere",
+   "n": 4
+  },
+  {
+   "id": "uni",
+   "stems": [
+    "uni"
+   ],
+   "kr": "하나",
+   "latin": "unus",
+   "n": 5
+  },
+  {
+   "id": "cred",
+   "stems": [
+    "cred"
+   ],
+   "kr": "믿다",
+   "latin": "credere",
+   "n": 4
+  },
+  {
+   "id": "spir",
+   "stems": [
+    "spir"
+   ],
+   "kr": "숨쉬다",
+   "latin": "spirare",
+   "n": 4
+  },
+  {
+   "id": "part",
+   "stems": [
+    "part"
+   ],
+   "kr": "나누다",
+   "latin": "pars",
+   "n": 6
+  },
+  {
+   "id": "liter",
+   "stems": [
+    "liter"
+   ],
+   "kr": "글자",
+   "latin": "littera",
+   "n": 4
+  },
+  {
+   "id": "cre",
+   "stems": [
+    "cre"
+   ],
+   "kr": "만들다",
+   "latin": "crescere",
+   "n": 4
+  },
+  {
+   "id": "par",
+   "stems": [
+    "par"
+   ],
+   "kr": "갖추다",
+   "latin": "par",
+   "n": 4
+  },
+  {
+   "id": "clin",
+   "stems": [
+    "clin"
+   ],
+   "kr": "기울다",
+   "latin": "clinare",
+   "n": 4
+  },
+  {
+   "id": "arch",
+   "stems": [
+    "arch"
+   ],
+   "kr": "지배하다",
+   "latin": "archein(그리스)",
+   "n": 5
+  },
+  {
+   "id": "fac",
+   "stems": [
+    "fac"
+   ],
+   "kr": "만들다",
+   "latin": "facere",
+   "n": 4
+  },
+  {
+   "id": "pens",
+   "stems": [
+    "pens"
+   ],
+   "kr": "무게를 달다",
+   "latin": "pendere",
+   "n": 4
+  },
+  {
+   "id": "min",
+   "stems": [
+    "min"
+   ],
+   "kr": "캐다",
+   "latin": "minor",
+   "n": 4
+  },
+  {
+   "id": "her",
+   "stems": [
+    "her"
+   ],
+   "kr": "붙어 있다",
+   "latin": "haerere",
+   "n": 4
+  }
+ ],
+ "affixes": [
+  {
+   "id": "un",
+   "kr": "아닌 · 반대",
+   "type": "pre",
+   "ex": [
+    "unhappy",
+    "unable",
+    "unlock",
+    "unusual"
+   ],
+   "inList": [
+    "unlike",
+    "unusual",
+    "unfamiliar",
+    "uncertain",
+    "unstable"
+   ]
+  },
+  {
+   "id": "re",
+   "kr": "다시 · 뒤로",
+   "type": "pre",
+   "ex": [
+    "remind",
+    "refund",
+    "rebuild",
+    "return"
+   ],
+   "inList": [
+    "remind",
+    "refund",
+    "return"
+   ]
+  },
+  {
+   "id": "pre",
+   "kr": "먼저 · 미리",
+   "type": "pre",
+   "ex": [
+    "preview",
+    "prepay",
+    "preserve",
+    "predict"
+   ],
+   "inList": [
+    "preserve",
+    "predict"
+   ]
+  },
+  {
+   "id": "dis",
+   "kr": "아닌 · 떨어져",
+   "type": "pre",
+   "ex": [
+    "disagree",
+    "dislike",
+    "discover",
+    "discard"
+   ],
+   "inList": [
+    "disagree",
+    "dislike",
+    "discover",
+    "discard"
+   ]
+  },
+  {
+   "id": "ex",
+   "kr": "밖으로",
+   "type": "pre",
+   "ex": [
+    "exit",
+    "export",
+    "exchange",
+    "explain"
+   ],
+   "inList": [
+    "export",
+    "exchange",
+    "explain"
+   ]
+  },
+  {
+   "id": "sub",
+   "kr": "아래로",
+   "type": "pre",
+   "ex": [
+    "subway",
+    "submarine",
+    "subtitle",
+    "subscribe"
+   ],
+   "inList": [
+    "subway",
+    "subscribe"
+   ]
+  },
+  {
+   "id": "inter",
+   "kr": "사이에",
+   "type": "pre",
+   "ex": [
+    "internet",
+    "interview",
+    "international",
+    "interactive"
+   ],
+   "inList": [
+    "internet",
+    "interview",
+    "international",
+    "interactive"
+   ]
+  },
+  {
+   "id": "trans",
+   "kr": "건너 · 넘어",
+   "type": "pre",
+   "ex": [
+    "translate",
+    "transport",
+    "transplant",
+    "transform"
+   ],
+   "inList": [
+    "translate",
+    "transplant",
+    "transform"
+   ]
+  },
+  {
+   "id": "over",
+   "kr": "너무 · 위로",
+   "type": "pre",
+   "ex": [
+    "overseas",
+    "overcome",
+    "overwork",
+    "overlook"
+   ],
+   "inList": [
+    "overseas",
+    "overcome",
+    "overlook"
+   ]
+  },
+  {
+   "id": "under",
+   "kr": "아래 · 부족하게",
+   "type": "pre",
+   "ex": [
+    "underground",
+    "underline",
+    "undertake",
+    "understand"
+   ],
+   "inList": [
+    "underwater"
+   ]
+  },
+  {
+   "id": "mis",
+   "kr": "잘못",
+   "type": "pre",
+   "ex": [
+    "mistake",
+    "misunderstand",
+    "misuse",
+    "mislead"
+   ],
+   "inList": [
+    "mistake",
+    "misunderstand"
+   ]
+  },
+  {
+   "id": "co",
+   "kr": "함께",
+   "type": "pre",
+   "ex": [
+    "cooperate",
+    "coworker",
+    "coexist",
+    "colleague"
+   ],
+   "inList": [
+    "cooperate",
+    "coexist",
+    "colleague"
+   ]
+  },
+  {
+   "id": "tion",
+   "kr": "~하는 것",
+   "type": "suf",
+   "ex": [
+    "information",
+    "education",
+    "action",
+    "solution"
+   ],
+   "inList": [
+    "information",
+    "education"
+   ],
+   "pos": "명사",
+   "sig": "spell",
+   "acc": 99,
+   "sigN": 122,
+   "posCode": "n"
+  },
+  {
+   "id": "ment",
+   "kr": "~함",
+   "type": "suf",
+   "ex": [
+    "achievement",
+    "agreement",
+    "argument",
+    "payment"
+   ],
+   "inList": [
+    "achievement",
+    "argument",
+    "payment"
+   ],
+   "pos": "명사",
+   "sig": "stem",
+   "acc": 100,
+   "sigN": 12,
+   "posCode": "n"
+  },
+  {
+   "id": "ness",
+   "kr": "~인 상태",
+   "type": "suf",
+   "ex": [
+    "kindness",
+    "fitness",
+    "illness",
+    "darkness"
+   ],
+   "inList": [
+    "fitness",
+    "illness"
+   ],
+   "pos": "명사",
+   "sig": "stem",
+   "acc": 100,
+   "sigN": 3,
+   "posCode": "n"
+  },
+  {
+   "id": "ity",
+   "kr": "~인 성질",
+   "type": "suf",
+   "ex": [
+    "activity",
+    "ability",
+    "authority",
+    "reality"
+   ],
+   "inList": [
+    "activity",
+    "ability",
+    "authority"
+   ],
+   "pos": "명사",
+   "sig": "spell",
+   "acc": 100,
+   "sigN": 54,
+   "posCode": "n"
+  },
+  {
+   "id": "ive",
+   "kr": "~하는",
+   "type": "suf",
+   "ex": [
+    "creative",
+    "active",
+    "expensive",
+    "impressive"
+   ],
+   "inList": [
+    "creative",
+    "active",
+    "expensive",
+    "impressive"
+   ],
+   "pos": "형용사",
+   "sig": "off",
+   "acc": 89,
+   "sigN": 9,
+   "posCode": "adj"
+  },
+  {
+   "id": "ous",
+   "kr": "~한",
+   "type": "suf",
+   "ex": [
+    "dangerous",
+    "famous",
+    "nervous",
+    "curious"
+   ],
+   "inList": [
+    "dangerous",
+    "nervous",
+    "curious"
+   ],
+   "pos": "형용사",
+   "sig": "spell",
+   "acc": 100,
+   "sigN": 35,
+   "posCode": "adj"
+  },
+  {
+   "id": "ful",
+   "kr": "~로 가득한",
+   "type": "suf",
+   "ex": [
+    "careful",
+    "helpful",
+    "colorful",
+    "cheerful"
+   ],
+   "inList": [
+    "careful",
+    "colorful",
+    "cheerful"
+   ],
+   "pos": "형용사",
+   "sig": "spell",
+   "acc": 100,
+   "sigN": 9,
+   "posCode": "adj"
+  },
+  {
+   "id": "less",
+   "kr": "~이 없는",
+   "type": "suf",
+   "ex": [
+    "careless",
+    "endless",
+    "useless",
+    "wireless"
+   ],
+   "inList": [
+    "careless",
+    "endless",
+    "wireless"
+   ],
+   "pos": "형용사",
+   "sig": "stem",
+   "acc": 100,
+   "sigN": 1,
+   "posCode": "adj"
+  },
+  {
+   "id": "able",
+   "kr": "~할 수 있는",
+   "type": "suf",
+   "ex": [
+    "reasonable",
+    "reliable",
+    "renewable",
+    "portable"
+   ],
+   "inList": [
+    "reasonable",
+    "reliable",
+    "renewable",
+    "portable"
+   ],
+   "pos": "형용사",
+   "sig": "stem",
+   "acc": 100,
+   "sigN": 3,
+   "posCode": "adj"
+  },
+  {
+   "id": "ize",
+   "kr": "~하게 만들다",
+   "type": "suf",
+   "ex": [
+    "organize",
+    "memorize",
+    "realize",
+    "summarize"
+   ],
+   "inList": [
+    "organize",
+    "memorize",
+    "summarize"
+   ],
+   "pos": "동사",
+   "sig": "spell",
+   "acc": 100,
+   "sigN": 16,
+   "posCode": "v"
+  },
+  {
+   "id": "ify",
+   "kr": "~하게 하다",
+   "type": "suf",
+   "ex": [
+    "simplify",
+    "verify",
+    "modify",
+    "amplify"
+   ],
+   "inList": [
+    "verify",
+    "modify",
+    "amplify"
+   ],
+   "pos": "동사",
+   "sig": "spell",
+   "acc": 100,
+   "sigN": 11,
+   "posCode": "v"
+  },
+  {
+   "id": "ly",
+   "kr": "~하게",
+   "type": "suf",
+   "ex": [
+    "quickly",
+    "slowly",
+    "currently",
+    "daily"
+   ],
+   "inList": [
+    "currently",
+    "daily"
+   ],
+   "pos": "부사",
+   "sig": "off",
+   "acc": 78,
+   "sigN": 9,
+   "posCode": "adv"
+  }
+ ]
+}

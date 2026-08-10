@@ -1,0 +1,18 @@
+{ "words": [
+  { "w": "swamp", "p": "swɑːmp", "s": "n", "g": "m2", "mo": 10,
+    "k": "늪", "k2": ["습지"],
+    "e": "Many strange plants live in the swamp.", "ek": "많은 이상한 식물이 늪에 산다.",
+    "f": ["swampy adj. 늪이 많은"] },
+  { "w": "sprout", "p": "spraʊt", "s": "v", "g": "m2", "mo": 10,
+    "k": "싹이 트다", "k2": ["돋아나다"],
+    "e": "Small green leaves sprout after the rain.", "ek": "비가 온 뒤 작은 초록 잎이 싹튼다.",
+    "f": ["sprout n. 싹"] },
+  { "w": "pause", "p": "pɔːz", "s": "v", "g": "m2", "mo": 11,
+    "k": "잠시 멈추다", "k2": ["중단하다"],
+    "e": "She paused before she answered me.", "ek": "그녀는 대답하기 전에 잠시 멈췄다.",
+    "f": ["pause n. 멈춤"] },
+  { "w": "outline", "p": "ˈaʊtlaɪn", "s": "n", "g": "m2", "mo": 12,
+    "k": "개요", "k2": ["윤곽"],
+    "e": "We wrote an outline of our new plan.", "ek": "우리는 새 계획의 개요를 썼다.",
+    "f": ["outline v. 개요를 잡다"] }
+] }

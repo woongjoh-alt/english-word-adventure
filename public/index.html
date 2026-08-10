@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>영단어 모험</title>
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0f1115">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="영단어">
+<link rel="manifest" href="./manifest.json">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="nav"><div class="navin">
+  <a class="brand" href="#/" id="brand">영단어 모험</a>
+  <a class="nlink" href="#/"      data-nav="home">홈</a>
+  <a class="nlink" href="#/drill" data-nav="drill">학습</a>
+  <a class="nlink" href="#/boss"  data-nav="boss">보스</a>
+  <a class="nlink" href="#/dex"   data-nav="dex">도감</a>
+  <a class="nlink" href="#/my"    data-nav="my">내 단어</a>
+  <a class="nlink" href="#/rank"  data-nav="rank">순위</a>
+  <a class="nlink" href="#/stats" data-nav="stats">기록</a>
+  <!-- 상점은 ⚙️ 설정 안에 넣었다가 "어디서 사?" 를 들었다. 아이가 설정을 뒤질 리 없다. -->
+  <a class="nlink" href="#/shop"  data-nav="shop">🏪 상점</a>
+  <span class="sp"></span>
+  <!-- 설정으로 가는 길이 **동기화 상태 칩 하나뿐**이었다. 그 칩은 "저장됨 09:35" 라고
+       적혀 있고 title="설정" 은 마우스를 올려야 보인다 — 폰에는 없는 버튼이었다.
+       상태 표시와 설정 버튼을 갈라 놓는다. -->
+  <span class="chip" id="sync">…</span>
+  <a class="nlink gear" href="#/settings" data-nav="settings" aria-label="설정">⚙️</a>
+</div></div>
+
+<main><div class="wrap" id="app"></div></main>
+
+<div id="foot"></div>
+<div id="fx"></div>
+<div class="sr" id="live" aria-live="polite" role="status"></div>
+
+<script src="./game.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>

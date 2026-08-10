@@ -1,0 +1,6 @@
+{ "words": [
+  { "w": "nationality", "p": "næʃəˈnæləti", "s": "n", "g": "e6", "mo": 7,
+    "k": "국적", "k2": ["나라 소속"],
+    "e": "What is your nationality?", "ek": "당신의 국적은 무엇인가요?",
+    "f": ["national adj. 국가의"], "r": "nation", "rk": "국가" }
+] }

@@ -1,0 +1,96 @@
+{
+  "words": [
+    {
+      "w": "outspoken",
+      "p": "aʊtˈspoʊkən",
+      "s": "adj",
+      "g": "h1",
+      "mo": 6,
+      "k": "거리낌 없이 말하는",
+      "k2": ["솔직한"],
+      "e": "An outspoken student questioned the new school rule.",
+      "ek": "거리낌 없이 말하는 한 학생이 새 교칙에 의문을 제기했다.",
+      "f": ["outspokenness n. 솔직함"]
+    },
+    {
+      "w": "barter",
+      "p": "ˈbɑːrtər",
+      "s": "v",
+      "g": "h1",
+      "mo": 9,
+      "k": "물물교환하다",
+      "k2": ["물물교환"],
+      "e": "Early traders bartered salt for gold and spices.",
+      "ek": "초기 상인들은 소금을 금과 향신료와 물물교환했다."
+    },
+    {
+      "w": "boom",
+      "p": "buːm",
+      "s": "n",
+      "g": "h1",
+      "mo": 9,
+      "k": "호황",
+      "k2": ["급증", "쾅 하는 소리"],
+      "e": "The tourism boom created many new jobs downtown.",
+      "ek": "관광 호황은 시내에 많은 새 일자리를 만들었다."
+    },
+    {
+      "w": "navigate",
+      "p": "ˈnævɪɡeɪt",
+      "s": "v",
+      "g": "h1",
+      "mo": 10,
+      "k": "길을 찾다",
+      "k2": ["항해하다", "탐색하다"],
+      "e": "Sailors once navigated by the position of the stars.",
+      "ek": "선원들은 한때 별의 위치로 길을 찾았다.",
+      "f": ["navigation n. 항해, 길 찾기"],
+      "r": "nav",
+      "rk": "배"
+    },
+    {
+      "w": "harness",
+      "p": "ˈhɑːrnəs",
+      "s": "v",
+      "g": "h1",
+      "mo": 11,
+      "k": "이용하다",
+      "k2": ["마구를 채우다", "마구"],
+      "e": "Engineers harness wind power to produce clean electricity.",
+      "ek": "공학자들은 깨끗한 전기를 생산하려고 풍력을 이용한다."
+    },
+    {
+      "w": "shrink",
+      "p": "ʃrɪŋk",
+      "s": "v",
+      "g": "h1",
+      "mo": 12,
+      "k": "줄어들다",
+      "k2": ["오그라들다", "움츠러들다"],
+      "e": "The glacier has shrunk sharply over the past decade.",
+      "ek": "그 빙하는 지난 10년 동안 급격히 줄어들었다."
+    },
+    {
+      "w": "beforehand",
+      "p": "bɪˈfɔːrhænd",
+      "s": "adv",
+      "g": "h1",
+      "mo": 12,
+      "k": "미리",
+      "k2": ["사전에"],
+      "e": "We booked the tickets beforehand to avoid long lines.",
+      "ek": "우리는 긴 줄을 피하려고 미리 표를 예매했다."
+    },
+    {
+      "w": "aftermath",
+      "p": "ˈæftərmæθ",
+      "s": "n",
+      "g": "h1",
+      "mo": 12,
+      "k": "여파",
+      "k2": ["직후의 시기"],
+      "e": "In the aftermath of the flood, volunteers rebuilt homes.",
+      "ek": "홍수의 여파 속에서 자원봉사자들이 집을 다시 지었다."
+    }
+  ]
+}

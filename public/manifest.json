@@ -1,0 +1,20 @@
+{
+  "name": "영단어 모험",
+  "short_name": "영단어",
+  "description": "초·중·고 영단어를 외우고 캐릭터를 모으는 개인 학습 사이트",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f1115",
+  "theme_color": "#0f1115",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='96' fill='%235b3df5'/%3E%3Ctext x='256' y='300' font-size='190' font-family='sans-serif' font-weight='bold' fill='white' text-anchor='middle'%3EABC%3C/text%3E%3Ctext x='256' y='410' font-size='90' font-family='sans-serif' fill='%23c9bcff' text-anchor='middle'%3E%EB%AA%A8%ED%97%98%3C/text%3E%3C/svg%3E",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

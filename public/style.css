@@ -1,0 +1,340 @@
+/* vocab5 — 초·중등생이 쓴다. 크게, 또렷하게, 손가락으로 눌리게. */
+
+:root{
+  --bg:#f5f6fa; --panel:#fff; --panel2:#eceff6; --line:#dde2ec;
+  --tx:#141822; --tx2:#5a6478; --tx3:#8a94a8;
+  --acc:#5b3df5; --acc2:#8b6cff;
+  --ok:#12945f; --warn:#d1810a; --bad:#dc3a3a; --gold:#e0a020;
+  --C:#3aa76d; --B:#2f7ff6; --A:#8b5cf6; --S:#e0871a;
+  --hp:#e2483d; --xp:#5b3df5; --atk:#f0783c; --def:#3f9bd8;
+  --r:14px; --fs:16px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0f1115; --panel:#181b22; --panel2:#212630; --line:#2c323e;
+    --tx:#e8ebf2; --tx2:#9aa4b8; --tx3:#6b7488;
+    --acc:#8b6cff; --acc2:#a48dff;
+    --ok:#3fbb87; --warn:#e6ad55; --bad:#f0706c; --gold:#f0c14b;
+    --C:#4cc98a; --B:#5b9bff; --A:#a78bfa; --S:#f0a648;
+    --hp:#f0706c; --xp:#8b6cff; --atk:#ff9663; --def:#63b6f0;
+  }
+}
+/* 글자 크기 3단계 — 설정에서 바꾼다 */
+html[data-font="2"]{ --fs:17.5px; --r:15px }
+html[data-font="3"]{ --fs:19px; --r:16px }
+html[data-font="2"] body{ letter-spacing:.005em; line-height:1.7 }
+html[data-font="3"] body{ letter-spacing:.01em;  line-height:1.75 }
+
+*{ box-sizing:border-box; -webkit-tap-highlight-color:transparent }
+html,body{ margin:0; padding:0 }
+body{
+  background:var(--bg); color:var(--tx);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Malgun Gothic","Apple SD Gothic Neo",sans-serif;
+  font-size:var(--fs); line-height:1.65;
+  overscroll-behavior-y:contain;
+}
+a{ color:var(--acc); text-decoration:none }
+a:hover{ text-decoration:underline }
+.mono{ font-variant-numeric:tabular-nums }
+.muted{ color:var(--tx2) } .dim{ color:var(--tx3) }
+h1{ font-size:1.15rem; margin:0; letter-spacing:-.02em }
+h2{ font-size:1rem; margin:0 0 12px; letter-spacing:-.01em }
+
+/* 연출을 끄면 전부 즉시 표시된다 */
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{ animation-duration:.01ms !important; animation-iteration-count:1 !important;
+    transition-duration:.01ms !important; scroll-behavior:auto !important }
+}
+html[data-motion="0"] *,html[data-motion="0"] *::before,html[data-motion="0"] *::after{
+  animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important;
+}
+
+:focus-visible{ outline:3px solid var(--acc); outline-offset:2px; border-radius:6px }
+
+/* ── 레이아웃 ─────────────────────────────────────────────── */
+.wrap{ max-width:820px; margin:0 auto; padding:0 14px }
+@media(min-width:560px){ .wrap{ padding:0 20px } }
+@media(min-width:1000px){ .wrap{ max-width:1060px } }
+.wrap.narrow{ max-width:680px }
+main{ padding:16px 0 88px }
+.cols{ display:grid; gap:12px; align-items:start }
+@media(min-width:900px){ .cols{ grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:16px } }
+.cols>*{ min-width:0 }
+
+.nav{ position:sticky; top:0; z-index:30; background:color-mix(in srgb,var(--bg) 90%,transparent);
+  backdrop-filter:blur(12px); border-bottom:1px solid var(--line) }
+/* **학습 중에는 상단 메뉴를 붙잡아 두지 않는다.** 문항을 푸는 동안 메뉴로 갈 일이 없고,
+   sticky 로 두면 35~39px 을 늘 차지해 작은 화면에서 보기가 밀려난다.
+   스크롤을 올리면 그대로 다시 보이고, 나가는 길은 하단 「그만」 버튼에 있다. */
+html[data-view="drill"] .nav{ position:static }
+.navin{ max-width:1060px; margin:0 auto; padding:9px 14px; display:flex; align-items:center; gap:14px;
+  overflow-x:auto; scrollbar-width:none }
+.navin::-webkit-scrollbar{ display:none }
+.brand{ font-weight:800; font-size:.9rem; color:var(--tx); letter-spacing:-.02em; white-space:nowrap }
+.brand:hover{ text-decoration:none }
+.nlink{ font-size:.88rem; color:var(--tx2); white-space:nowrap; padding:6px 0; font-weight:500 }
+.nlink.on{ color:var(--acc); font-weight:800 }
+.nlink:hover{ text-decoration:none; color:var(--tx) }
+.sp{ margin-left:auto }
+/* 설정 톱니 — 상태 칩 옆에 늘 보이게. 폰에는 hover 가 없어서 title 로는 못 찾는다.
+   터치 타깃을 44px 로 잡는다 (이모지 글자만 두면 눌리는 자리가 너무 좁다). */
+.nlink.gear{ font-size:1.05rem; line-height:1; padding:0 4px; min-width:44px; min-height:44px;
+  display:grid; place-items:center; text-decoration:none }
+.nlink.gear.on{ filter:none; background:var(--panel2); border-radius:11px }
+
+.card{ background:var(--panel); border:1px solid var(--line); border-radius:var(--r); padding:14px; margin-bottom:12px }
+@media(min-width:560px){ .card{ padding:16px } }
+.card.tight{ padding:12px }
+.empty{ text-align:center; color:var(--tx3); padding:32px 12px }
+
+/* ── 버튼 — 손가락으로 눌린다. 최소 48px ──────────────────── */
+button{ font:inherit; font-weight:700; cursor:pointer; border-radius:11px; border:1px solid transparent;
+  min-height:48px; padding:11px 16px; background:var(--acc); color:#fff; letter-spacing:-.01em;
+  transition:transform .08s, filter .15s }
+button:active{ transform:scale(.97) }
+button:disabled{ opacity:.42; cursor:default; transform:none }
+button.ghost{ background:var(--panel2); color:var(--tx2); border-color:var(--line) }
+button.ghost:hover:not(:disabled){ color:var(--tx); border-color:var(--acc) }
+button.danger{ background:var(--bad) }
+button.sm{ min-height:38px; padding:7px 12px; font-size:.85rem; border-radius:9px }
+.row{ display:flex; gap:8px; flex-wrap:wrap; align-items:center }
+.row.tight{ gap:6px }
+.f1{ flex:1; min-width:0 }
+input[type=text],input[type=number],input[type=password],textarea,select{
+  font:inherit; padding:11px 13px; min-height:48px; border-radius:11px; border:1px solid var(--line);
+  background:var(--panel2); color:var(--tx); width:100% }
+textarea{ min-height:120px; line-height:1.6; resize:vertical }
+input:focus,textarea:focus,select:focus{ outline:none; border-color:var(--acc);
+  box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 22%,transparent) }
+label{ font-size:.82rem; color:var(--tx2); font-weight:600; display:block; margin-bottom:5px }
+
+.chips{ display:flex; gap:6px; flex-wrap:wrap }
+.chip{ font-size:.78rem; padding:6px 11px; border-radius:999px; border:1px solid var(--line);
+  background:var(--panel); color:var(--tx2); white-space:nowrap; cursor:pointer; font-weight:600 }
+.chip.on{ background:var(--acc); color:#fff; border-color:var(--acc) }
+.chip.ok{ color:var(--ok) } .chip.bad{ color:var(--bad) } .chip.warn{ color:var(--warn) }
+a.chip:hover{ text-decoration:none }
+.tag{ display:inline-block; font-size:.68rem; padding:2px 7px; border-radius:6px; font-weight:800;
+  background:var(--panel2); color:var(--tx2); vertical-align:middle }
+.tag.C{ background:color-mix(in srgb,var(--C) 20%,transparent); color:var(--C) }
+.tag.B{ background:color-mix(in srgb,var(--B) 20%,transparent); color:var(--B) }
+.tag.A{ background:color-mix(in srgb,var(--A) 20%,transparent); color:var(--A) }
+.tag.S{ background:color-mix(in srgb,var(--S) 22%,transparent); color:var(--S) }
+
+.bar{ height:8px; background:var(--panel2); border-radius:999px; overflow:hidden; margin:6px 0 }
+.bar>i{ display:block; height:100%; border-radius:999px; background:var(--acc); transition:width .35s }
+.bar.xp>i{ background:linear-gradient(90deg,var(--acc),var(--acc2)) }
+.bar.hp>i{ background:var(--hp) }
+.bar.big{ height:12px }
+
+.note{ font-size:.82rem; color:var(--tx2); background:var(--panel2); border-radius:10px; padding:10px 12px; margin-top:10px }
+.note b{ color:var(--tx) }
+
+/* ── 홈 ───────────────────────────────────────────────────── */
+.hero{ display:flex; gap:14px; align-items:center }
+.hero .art{ flex:none; width:104px; height:104px; border-radius:18px; background:var(--panel2);
+  position:relative; overflow:hidden }
+@media(min-width:560px){ .hero .art{ width:128px; height:128px } }
+.hero .info{ flex:1; min-width:0 }
+.hero .nm{ font-size:1.2rem; font-weight:800; letter-spacing:-.02em }
+.hero .lv{ font-size:.82rem; color:var(--tx2); font-weight:700 }
+
+.stats{ display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-top:12px }
+.stat{ background:var(--panel2); border-radius:11px; padding:9px 10px; text-align:center }
+.stat .k{ font-size:.68rem; color:var(--tx3); font-weight:700; letter-spacing:.02em }
+.stat .v{ font-size:1.25rem; font-weight:800; letter-spacing:-.03em; line-height:1.25 }
+.stat.atk .v{ color:var(--atk) } .stat.hp .v{ color:var(--hp) } .stat.def .v{ color:var(--def) }
+.stat .n{ font-size:.66rem; color:var(--tx3) }
+
+.todo{ display:flex; align-items:center; gap:10px; padding:11px 0; border-top:1px solid var(--line) }
+.todo:first-child{ border-top:0 }
+.todo .mk{ flex:none; width:26px; height:26px; border-radius:9px; display:grid; place-items:center;
+  font-size:.8rem; font-weight:800; background:var(--panel2); color:var(--tx3) }
+.todo.done .mk{ background:color-mix(in srgb,var(--ok) 22%,transparent); color:var(--ok) }
+.todo .tt{ flex:1; font-size:.92rem; min-width:0 }
+.todo.done .tt{ color:var(--tx2) }
+.todo .rw{ font-size:.76rem; color:var(--tx3); font-weight:700; white-space:nowrap }
+
+.evt{ display:flex; gap:9px; align-items:center; padding:11px 13px; border-radius:12px; font-weight:700;
+  background:linear-gradient(100deg,color-mix(in srgb,var(--gold) 22%,var(--panel)),var(--panel));
+  border:1px solid color-mix(in srgb,var(--gold) 40%,var(--line)); margin-bottom:12px; font-size:.9rem }
+.evt .ic{ font-size:1.3rem }
+
+.streak{ display:inline-flex; align-items:center; gap:5px; font-weight:800; color:var(--warn) }
+.freeze{ display:inline-flex; align-items:center; gap:4px; font-size:.8rem; color:var(--def); font-weight:700 }
+
+/* ── 학습 카드 ────────────────────────────────────────────── */
+.qbar{ display:flex; align-items:center; gap:10px; font-size:.78rem; color:var(--tx3); font-weight:700;
+  margin-bottom:10px }
+.qbar .stg{ color:var(--acc) }
+/* min-height 는 **카드가 문항마다 들쭉날쭉해 보이지 않게** 두는 바닥값이다.
+   210px 이면 짧은 단어에서 절반이 빈 공간인데, 그 60px 때문에 작은 화면에서
+   4번 보기가 접힘선 아래로 내려간다. 답을 고르는 자리가 안 보이는 것보다
+   카드가 조금 들쭉날쭉한 편이 낫다. 답한 뒤 붙는 예문·어근은 .opts 아래에 있어
+   이 값과 무관하다. */
+.qcard{ background:var(--panel); border:1px solid var(--line); border-radius:18px; padding:22px 16px;
+  text-align:center; min-height:150px; display:flex; flex-direction:column; justify-content:center }
+.qcard.ok{ border-color:var(--ok); box-shadow:0 0 0 2px color-mix(in srgb,var(--ok) 30%,transparent) }
+.qcard.no{ border-color:var(--bad); box-shadow:0 0 0 2px color-mix(in srgb,var(--bad) 30%,transparent) }
+.qw{ font-size:2.1rem; font-weight:800; letter-spacing:-.03em; line-height:1.2; word-break:break-word }
+@media(min-width:560px){ .qw{ font-size:2.5rem } }
+.qk{ font-size:1.7rem; font-weight:800; letter-spacing:-.02em }
+.qipa{ font-size:.95rem; color:var(--tx2); margin-top:4px }
+.qpos{ font-size:.8rem; color:var(--tx3); font-weight:700 }
+.spk{ background:none; border:0; min-height:auto; padding:4px 8px; font-size:1.2rem; color:var(--tx2);
+  cursor:pointer; vertical-align:middle }
+.spk:hover{ color:var(--acc) }
+.qex{ margin-top:14px; padding-top:13px; border-top:1px solid var(--line); text-align:left }
+.qex .en{ font-size:1rem; line-height:1.55 } .qex .en b{ color:var(--acc) }
+.qex .ko{ font-size:.88rem; color:var(--tx2); margin-top:3px }
+.qex .fam{ font-size:.8rem; color:var(--tx3); margin-top:7px }
+.qroot{ margin-top:9px; font-size:.82rem; background:var(--panel2); border-radius:9px; padding:8px 10px }
+.qroot b{ color:var(--acc) }
+
+.opts{ display:grid; grid-template-columns:1fr 1fr; gap:9px; margin-top:14px }
+.opt{ min-height:60px; background:var(--panel2); color:var(--tx); border:2px solid var(--line);
+  font-size:1rem; font-weight:700; text-align:center; line-height:1.35; padding:10px 8px; word-break:break-word }
+.opt:hover:not(:disabled){ border-color:var(--acc) }
+.opt.pick{ border-color:var(--acc); background:color-mix(in srgb,var(--acc) 14%,var(--panel2)) }
+.opt.right{ border-color:var(--ok); background:color-mix(in srgb,var(--ok) 18%,var(--panel2)); color:var(--ok) }
+.opt.wrong{ border-color:var(--bad); background:color-mix(in srgb,var(--bad) 16%,var(--panel2)); color:var(--bad) }
+.opt.gone{ opacity:.28 }
+.opt .no{ display:inline-block; font-size:.72rem; color:var(--tx3); margin-right:5px; font-weight:800 }
+
+/* 정답·오답은 색만으로 구분하지 않는다 */
+.verd{ display:flex; align-items:center; justify-content:center; gap:8px; font-weight:800; font-size:1.05rem;
+  margin-top:13px; padding:11px; border-radius:12px }
+.verd.ok{ background:color-mix(in srgb,var(--ok) 16%,transparent); color:var(--ok) }
+.verd.no{ background:color-mix(in srgb,var(--bad) 16%,transparent); color:var(--bad) }
+.verd .sym{ font-size:1.4rem; line-height:1 }
+
+.typerow{ display:flex; gap:8px; margin-top:14px }
+.typerow input{ font-size:1.2rem; font-weight:700; text-align:center; letter-spacing:.06em }
+.hint{ font-size:.85rem; color:var(--tx3); margin-top:8px; letter-spacing:.18em; font-weight:700 }
+
+.foot{ position:fixed; left:0; right:0; bottom:0; z-index:25; background:var(--panel);
+  border-top:1px solid var(--line); padding:9px 14px calc(9px + env(safe-area-inset-bottom)) }
+.footin{ max-width:820px; margin:0 auto; display:flex; align-items:center; gap:10px }
+.footin .mini{ flex:none; width:38px; height:38px; border-radius:11px; background:var(--panel2); overflow:hidden }
+.footin .mid{ flex:1; min-width:0 }
+.footin .l1{ font-size:.78rem; font-weight:800; display:flex; gap:7px; align-items:center }
+.footin .l2{ font-size:.72rem; color:var(--tx3); font-weight:700 }
+.combo{ color:var(--gold); font-weight:800 }
+.combo.hot{ animation:pulse .5s ease }
+@keyframes pulse{ 0%{transform:scale(1)} 40%{transform:scale(1.22)} 100%{transform:scale(1)} }
+
+.pop{ position:fixed; left:50%; top:38%; transform:translateX(-50%); z-index:60; pointer-events:none;
+  font-size:2rem; font-weight:900; color:var(--gold); text-shadow:0 2px 12px rgba(0,0,0,.35);
+  animation:fly .9s ease-out forwards }
+@keyframes fly{ 0%{opacity:0;transform:translate(-50%,10px) scale(.7)}
+  25%{opacity:1;transform:translate(-50%,-6px) scale(1.1)}
+  100%{opacity:0;transform:translate(-50%,-52px) scale(1)} }
+
+/* ── 전투 ─────────────────────────────────────────────────── */
+.bhead{ background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:14px; margin-bottom:12px;
+  text-align:center; position:relative; overflow:hidden }
+.bhead .bn{ font-size:.8rem; color:var(--tx3); font-weight:700 }
+.bhead .bt{ font-size:1.1rem; font-weight:800; letter-spacing:-.02em; margin-bottom:8px }
+.bhead .bart{ width:132px; height:132px; margin:0 auto 8px; position:relative }
+.bhead.hit{ animation:shake .3s }
+@keyframes shake{ 0%,100%{transform:translateX(0)} 25%{transform:translateX(-7px)}
+  50%{transform:translateX(6px)} 75%{transform:translateX(-4px)} }
+.hpnum{ font-size:.82rem; font-weight:800; color:var(--tx2) }
+
+.bfoot{ background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:11px 13px; margin-top:12px }
+.bfoot .r1{ display:flex; align-items:center; gap:9px; font-weight:800; font-size:.85rem }
+.bfoot .sk{ display:flex; gap:5px; flex-wrap:wrap; margin-top:7px }
+.bfoot .sk span{ font-size:.72rem; padding:3px 8px; border-radius:7px; background:var(--panel2); color:var(--acc); font-weight:700 }
+.dmg{ position:absolute; right:14px; top:14px; font-size:1.6rem; font-weight:900; color:var(--atk);
+  animation:fly .8s ease-out forwards }
+.dmg.crit{ color:var(--gold); font-size:2rem }
+
+/* ── 도감 ─────────────────────────────────────────────────── */
+.dex{ display:grid; grid-template-columns:repeat(3,1fr); gap:9px }
+@media(min-width:520px){ .dex{ grid-template-columns:repeat(4,1fr) } }
+@media(min-width:820px){ .dex{ grid-template-columns:repeat(6,1fr) } }
+.dcell{ background:var(--panel); border:1px solid var(--line); border-radius:13px; padding:8px 6px;
+  text-align:center; cursor:pointer; transition:transform .1s, border-color .15s }
+.dcell:active{ transform:scale(.96) }
+.dcell:hover{ border-color:var(--acc) }
+.dcell .art{ width:100%; aspect-ratio:1; border-radius:10px; background:var(--panel2); position:relative; overflow:hidden }
+.dcell .nm{ font-size:.74rem; font-weight:800; margin-top:5px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis }
+.dcell .lv{ font-size:.66rem; color:var(--tx3); font-weight:700 }
+.dcell.lock .art{ filter:brightness(0) opacity(.22) }
+.dcell.lock .nm{ color:var(--tx3) }
+/* 실력 시험에서 만난 캐릭터 — 실루엣은 아니고 회색. 볼거리는 생기고 모으고 싶은 마음은 남는다 */
+.dcell.met .art{ filter:grayscale(1) opacity(.55) }
+.dcell.met .nm{ color:var(--tx2) }
+.cart.gray{ filter:grayscale(1) opacity(.6) }
+.dcell.now{ border-color:var(--acc); box-shadow:0 0 0 2px color-mix(in srgb,var(--acc) 30%,transparent) }
+
+.cart{ width:100%; height:100%; background-size:contain; background-repeat:no-repeat; background-position:center }
+.aura{ position:absolute; inset:0; pointer-events:none }
+.aura.s2{ background:radial-gradient(circle at 50% 62%, color-mix(in srgb,var(--acc) 26%,transparent) 0%, transparent 62%) }
+.aura.s3{ background:radial-gradient(circle at 50% 58%, color-mix(in srgb,var(--gold) 40%,transparent) 0%, transparent 68%);
+  animation:glow 2.4s ease-in-out infinite }
+.aura.boss{ background:radial-gradient(circle at 50% 58%, color-mix(in srgb,var(--bad) 46%,transparent) 0%, transparent 70%);
+  animation:glow 1.6s ease-in-out infinite }
+@keyframes glow{ 0%,100%{opacity:.55} 50%{opacity:1} }
+.cart.dark{ filter:brightness(.35) saturate(1.5) contrast(1.15) }
+
+/* ── 목록 ─────────────────────────────────────────────────── */
+.grp{ border:1px solid var(--line); border-radius:13px; margin-bottom:9px; overflow:hidden; background:var(--panel) }
+.grph{ display:flex; align-items:center; gap:9px; padding:12px 13px; cursor:pointer; user-select:none; min-height:52px }
+.grph:hover{ background:var(--panel2) }
+.grph .gn{ font-weight:800; font-size:.94rem; flex:1; min-width:0 }
+.grph .gm{ font-size:.78rem; color:var(--tx3); font-weight:700; white-space:nowrap }
+.grpb{ padding:0 13px 12px; display:none }
+.grp.open .grpb{ display:block }
+.chev{ color:var(--tx3); font-size:.7rem; transition:transform .2s }
+.grp.open .chev{ transform:rotate(90deg) }
+
+.li{ display:flex; align-items:center; gap:10px; padding:11px 0; border-top:1px solid var(--line) }
+.li:first-child{ border-top:0 }
+.li .lw{ font-weight:800; font-size:.95rem }
+.li .lk{ font-size:.85rem; color:var(--tx2) }
+.li .mid{ flex:1; min-width:0 }
+.li .st{ font-size:.68rem; padding:3px 7px; border-radius:6px; font-weight:800; white-space:nowrap;
+  background:var(--panel2); color:var(--tx3) }
+.li .st.learn{ background:color-mix(in srgb,var(--warn) 20%,transparent); color:var(--warn) }
+.li .st.mature{ background:color-mix(in srgb,var(--ok) 20%,transparent); color:var(--ok) }
+.li .st.wrong{ background:color-mix(in srgb,var(--bad) 20%,transparent); color:var(--bad) }
+
+.bcard{ display:flex; align-items:center; gap:11px; padding:11px; border:1px solid var(--line);
+  border-radius:13px; margin-bottom:8px; background:var(--panel) }
+.bcard .art{ flex:none; width:52px; height:52px; border-radius:11px; background:var(--panel2); position:relative; overflow:hidden }
+.bcard .mid{ flex:1; min-width:0 }
+.bcard .bn{ font-weight:800; font-size:.92rem }
+.bcard .bs{ font-size:.78rem; color:var(--tx2) }
+.bcard.can{ border-color:var(--acc); box-shadow:0 0 0 2px color-mix(in srgb,var(--acc) 22%,transparent) }
+.bcard.clear{ opacity:.62 }
+
+/* ── 히트맵 ───────────────────────────────────────────────── */
+.heat{ display:grid; grid-auto-flow:column; grid-template-rows:repeat(7,1fr); gap:3px; overflow-x:auto;
+  padding-bottom:4px; scrollbar-width:thin }
+.heat i{ width:11px; height:11px; border-radius:3px; background:var(--panel2) }
+.heat i[data-l="1"]{ background:color-mix(in srgb,var(--acc) 28%,var(--panel2)) }
+.heat i[data-l="2"]{ background:color-mix(in srgb,var(--acc) 52%,var(--panel2)) }
+.heat i[data-l="3"]{ background:color-mix(in srgb,var(--acc) 76%,var(--panel2)) }
+.heat i[data-l="4"]{ background:var(--acc) }
+
+/* ── 전체화면 연출 ────────────────────────────────────────── */
+.fs{ position:fixed; inset:0; z-index:100; background:rgba(6,8,14,.94); display:grid; place-items:center;
+  text-align:center; padding:24px; cursor:pointer; animation:fade .25s }
+@keyframes fade{ from{opacity:0} to{opacity:1} }
+.fs .big{ font-size:1.7rem; font-weight:900; color:#fff; letter-spacing:-.03em }
+.fs .sub{ color:#c9cfdd; margin-top:6px; font-size:.92rem }
+.fs .art{ width:200px; height:200px; margin:0 auto 16px; position:relative; animation:rise .7s cubic-bezier(.2,1.4,.4,1) }
+@keyframes rise{ 0%{transform:scale(.4) translateY(30px);opacity:0} 100%{transform:scale(1) translateY(0);opacity:1} }
+.fs .tap{ color:#7b8398; font-size:.8rem; margin-top:22px }
+.fs .rays{ position:absolute; inset:-40%; background:conic-gradient(from 0deg,
+  transparent 0 8deg, color-mix(in srgb,var(--gold) 55%,transparent) 8deg 12deg, transparent 12deg 30deg);
+  animation:spin 9s linear infinite; opacity:.5 }
+@keyframes spin{ to{ transform:rotate(360deg) } }
+
+.lock{ text-align:center; padding:48px 20px }
+.lock .em{ font-size:3rem; margin-bottom:10px }
+.lock .t{ font-size:1.2rem; font-weight:800; letter-spacing:-.03em }
+
+.sr{ position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden;
+  clip:rect(0,0,0,0); white-space:nowrap; border:0 }

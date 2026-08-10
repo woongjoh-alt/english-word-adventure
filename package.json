@@ -1,0 +1,39 @@
+{
+  "name": "english-word-adventure",
+  "version": "1.0.0",
+  "description": "A vocabulary-learning web app for Korean school kids: paste the day's wordlist, drill it three times, then let spaced repetition hold it. Runs on Cloudflare Pages for up to 8 kids.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/woongjoh-alt/english-word-adventure.git"
+  },
+  "keywords": [
+    "vocabulary",
+    "spaced-repetition",
+    "srs",
+    "education",
+    "cloudflare-pages",
+    "korean",
+    "english-learning",
+    "gamification"
+  ],
+  "type": "module",
+  "devDependencies": {
+    "jsdom": "^29.1.1"
+  },
+  "scripts": {
+    "check": "node tools/es5-check.mjs && node tools/state-check.mjs && node tools/check-words.mjs && node tools/api-check.mjs && node tools/smoke.mjs && node tools/e2e.mjs && node tools/xss-check.mjs && node tools/robust-check.mjs && node tools/ux-check.mjs",
+    "words": "node tools/check-words.mjs",
+    "smoke": "node tools/smoke.mjs",
+    "e2e": "node tools/e2e.mjs",
+    "serve": "npx serve public",
+    "deploy": "npm run check && node tools/stamp.mjs && npx wrangler pages deploy public --project-name vocab5 --branch main --commit-dirty=true",
+    "stamp": "node tools/stamp.mjs",
+    "es5": "node tools/es5-check.mjs",
+    "state": "node tools/state-check.mjs",
+    "api-check": "node tools/api-check.mjs",
+    "ux-check": "node tools/ux-check.mjs",
+    "xss-check": "node tools/xss-check.mjs",
+    "robust-check": "node tools/robust-check.mjs"
+  }
+}

@@ -1,0 +1,229 @@
+{ "words": [
+  { "w": "lecture", "p": "ˈlɛktʃər", "s": "n", "g": "e6", "mo": 3,
+    "k": "강의", "k2": ["수업"],
+    "e": "The lecture was very interesting.", "ek": "그 강의는 매우 흥미로웠다.",
+    "f": ["lecturer n. 강사"], "r": "lect", "rk": "읽다" },
+
+  { "w": "peer", "p": "pɪr", "s": "n", "g": "e6", "mo": 4,
+    "k": "또래",
+    "e": "She talked with her peers.", "ek": "그녀는 또래들과 이야기했다." },
+
+  { "w": "buddy", "p": "ˈbʌdi", "s": "n", "g": "e6", "mo": 4,
+    "k": "친구",
+    "e": "He is my best buddy.", "ek": "그는 내 가장 친한 친구다." },
+
+  { "w": "companion", "p": "kəmˈpænjən", "s": "n", "g": "e6", "mo": 4,
+    "k": "동반자", "k2": ["친구"],
+    "e": "A dog is a loyal companion.", "ek": "개는 충직한 동반자다.",
+    "r": "com+pan", "rk": "함께+빵" },
+
+  { "w": "bully", "p": "ˈbʊli", "s": "v", "g": "e6", "mo": 4,
+    "k": "괴롭히다",
+    "e": "Don't bully your classmates.", "ek": "친구를 괴롭히지 마라." },
+
+  { "w": "gossip", "p": "ˈɡɑsəp", "s": "v", "g": "e6", "mo": 4,
+    "k": "수다 떨다", "k2": ["소문내다"],
+    "e": "They gossip about others.", "ek": "그들은 다른 사람에 대해 수다를 떤다." },
+
+  { "w": "chat", "p": "tʃæt", "s": "v", "g": "e6", "mo": 4,
+    "k": "수다 떨다",
+    "e": "We chatted for hours.", "ek": "우리는 몇 시간 동안 수다를 떨었다." },
+
+  { "w": "smile", "p": "smaɪl", "s": "v", "g": "e6", "mo": 4,
+    "k": "미소짓다", "k2": ["미소"],
+    "e": "She smiled at me.", "ek": "그녀는 나에게 미소지었다." },
+
+  { "w": "meet", "p": "mit", "s": "v", "g": "e6", "mo": 4,
+    "k": "만나다",
+    "e": "Let's meet after school.", "ek": "방과 후에 만나자." },
+
+  { "w": "help", "p": "hɛlp", "s": "v", "g": "e6", "mo": 4,
+    "k": "돕다",
+    "e": "I will help my friend.", "ek": "나는 친구를 도울 것이다." },
+
+  { "w": "litter", "p": "ˈlɪtər", "s": "n", "g": "e6", "mo": 5,
+    "k": "쓰레기",
+    "e": "Don't leave litter on the beach.", "ek": "해변에 쓰레기를 버리지 마라." },
+
+  { "w": "garbage", "p": "ˈɡɑrbɪdʒ", "s": "n", "g": "e6", "mo": 5,
+    "k": "쓰레기",
+    "e": "Take out the garbage.", "ek": "쓰레기를 내다 버려라." },
+
+  { "w": "bin", "p": "bɪn", "s": "n", "g": "e6", "mo": 5,
+    "k": "쓰레기통",
+    "e": "Put it in the bin.", "ek": "그것을 쓰레기통에 넣어라." },
+
+  { "w": "poison", "p": "ˈpɔɪzən", "s": "n", "g": "e6", "mo": 5,
+    "k": "독",
+    "e": "The poison killed the plant.", "ek": "그 독은 식물을 죽였다.",
+    "f": ["poisonous adj. 독이 있는"] },
+
+  { "w": "contaminate", "p": "kənˈtæməneɪt", "s": "v", "g": "e6", "mo": 5,
+    "k": "오염시키다",
+    "e": "Chemicals contaminate the river.", "ek": "화학 물질이 강을 오염시킨다.",
+    "r": "contamin", "rk": "더럽히다" },
+
+  { "w": "oxygen", "p": "ˈɑksɪdʒən", "s": "n", "g": "e6", "mo": 5,
+    "k": "산소",
+    "e": "Plants produce oxygen.", "ek": "식물은 산소를 만든다." },
+
+  { "w": "carbon", "p": "ˈkɑrbən", "s": "n", "g": "e6", "mo": 5,
+    "k": "탄소",
+    "e": "Cars release carbon into the air.", "ek": "자동차는 공기 중에 탄소를 배출한다." },
+
+  { "w": "erosion", "p": "ɪˈroʊʒən", "s": "n", "g": "e6", "mo": 5,
+    "k": "침식",
+    "e": "Erosion damaged the coast.", "ek": "침식이 해안을 훼손했다.",
+    "f": ["erode v. 침식시키다"], "r": "rod", "rk": "갉아먹다" },
+
+  { "w": "smog", "p": "smɑɡ", "s": "n", "g": "e6", "mo": 5,
+    "k": "스모그",
+    "e": "Smog covered the city.", "ek": "스모그가 도시를 뒤덮었다." },
+
+  { "w": "spill", "p": "spɪl", "s": "v", "g": "e6", "mo": 5,
+    "k": "쏟다",
+    "e": "Oil spilled into the sea.", "ek": "기름이 바다로 쏟아졌다." },
+
+  { "w": "ruler", "p": "ˈrulər", "s": "n", "g": "e6", "mo": 6,
+    "k": "통치자",
+    "e": "The ruler was very wise.", "ek": "그 통치자는 매우 현명했다." },
+
+  { "w": "chief", "p": "tʃif", "s": "n", "g": "e6", "mo": 6,
+    "k": "족장", "k2": ["우두머리"],
+    "e": "The chief led his tribe.", "ek": "족장이 부족을 이끌었다." },
+
+  { "w": "monarch", "p": "ˈmɑnərk", "s": "n", "g": "e6", "mo": 6,
+    "k": "군주",
+    "e": "The monarch ruled the land.", "ek": "군주가 그 땅을 다스렸다.",
+    "r": "mono+arch", "rk": "하나+통치" },
+
+  { "w": "tribe", "p": "traɪb", "s": "n", "g": "e6", "mo": 6,
+    "k": "부족",
+    "e": "The tribe lived in the forest.", "ek": "그 부족은 숲에서 살았다." },
+
+  { "w": "pioneer", "p": "ˌpaɪəˈnɪr", "s": "n", "g": "e6", "mo": 6,
+    "k": "개척자",
+    "e": "She was a pioneer in science.", "ek": "그녀는 과학의 개척자였다." },
+
+  { "w": "map", "p": "mæp", "s": "n", "g": "e6", "mo": 7,
+    "k": "지도",
+    "e": "Look at the world map.", "ek": "세계 지도를 봐라." },
+
+  { "w": "hemisphere", "p": "ˈhɛməsfɪr", "s": "n", "g": "e6", "mo": 7,
+    "k": "반구",
+    "e": "Korea is in the northern hemisphere.", "ek": "한국은 북반구에 있다.",
+    "r": "hemi+sphere", "rk": "반+구" },
+
+  { "w": "immigrant", "p": "ˈɪməɡrənt", "s": "n", "g": "e6", "mo": 7,
+    "k": "이민자",
+    "e": "Many immigrants live here.", "ek": "많은 이민자들이 여기 산다.",
+    "r": "migr", "rk": "이동하다" },
+
+  { "w": "overseas", "p": "ˌoʊvərˈsiz", "s": "adv", "g": "e6", "mo": 7,
+    "k": "해외로", "k2": ["해외의"],
+    "e": "He studied overseas.", "ek": "그는 해외에서 공부했다." },
+
+  { "w": "boundary", "p": "ˈbaʊndəri", "s": "n", "g": "e6", "mo": 7,
+    "k": "경계",
+    "e": "A river forms the boundary.", "ek": "강이 경계를 이룬다." },
+
+  { "w": "unite", "p": "juˈnaɪt", "s": "v", "g": "e6", "mo": 7,
+    "k": "연합하다",
+    "e": "The two nations united.", "ek": "두 나라가 연합했다.",
+    "r": "uni", "rk": "하나" },
+
+  { "w": "ethnic", "p": "ˈɛθnɪk", "s": "adj", "g": "e6", "mo": 7,
+    "k": "민족의",
+    "e": "They wore ethnic clothes.", "ek": "그들은 민족 의상을 입었다." },
+
+  { "w": "nomad", "p": "ˈnoʊmæd", "s": "n", "g": "e6", "mo": 7,
+    "k": "유목민",
+    "e": "Nomads move from place to place.", "ek": "유목민은 이곳저곳을 옮겨 다닌다." },
+
+  { "w": "visa", "p": "ˈvizə", "s": "n", "g": "e6", "mo": 7,
+    "k": "비자",
+    "e": "You need a visa to enter.", "ek": "입국하려면 비자가 필요하다." },
+
+  { "w": "blog", "p": "blɑɡ", "s": "n", "g": "e6", "mo": 9,
+    "k": "블로그",
+    "e": "She writes a travel blog.", "ek": "그녀는 여행 블로그를 쓴다." },
+
+  { "w": "post", "p": "poʊst", "s": "v", "g": "e6", "mo": 9,
+    "k": "게시하다", "k2": ["올리다"],
+    "e": "He posted a photo online.", "ek": "그는 온라인에 사진을 올렸다." },
+
+  { "w": "editor", "p": "ˈɛdɪtər", "s": "n", "g": "e6", "mo": 9,
+    "k": "편집자",
+    "e": "The editor checked the article.", "ek": "편집자가 기사를 확인했다.",
+    "f": ["edit v. 편집하다"] },
+
+  { "w": "subscribe", "p": "səbˈskraɪb", "s": "v", "g": "e6", "mo": 9,
+    "k": "구독하다",
+    "e": "I subscribe to this channel.", "ek": "나는 이 채널을 구독한다.",
+    "r": "scrib", "rk": "쓰다" },
+
+  { "w": "price", "p": "praɪs", "s": "n", "g": "e6", "mo": 10,
+    "k": "가격",
+    "e": "The price is too high.", "ek": "가격이 너무 높다." },
+
+  { "w": "credit", "p": "ˈkrɛdɪt", "s": "n", "g": "e6", "mo": 10,
+    "k": "신용",
+    "e": "He paid by credit card.", "ek": "그는 신용 카드로 지불했다.",
+    "r": "cred", "rk": "믿다" },
+
+  { "w": "owe", "p": "oʊ", "s": "v", "g": "e6", "mo": 10,
+    "k": "빚지다",
+    "e": "I owe him ten dollars.", "ek": "나는 그에게 10달러를 빚졌다." },
+
+  { "w": "penny", "p": "ˈpɛni", "s": "n", "g": "e6", "mo": 10,
+    "k": "동전",
+    "e": "She saved every penny.", "ek": "그녀는 동전 하나까지 모았다." },
+
+  { "w": "fee", "p": "fi", "s": "n", "g": "e6", "mo": 10,
+    "k": "요금",
+    "e": "We paid an entrance fee.", "ek": "우리는 입장료를 냈다." },
+
+  { "w": "deposit", "p": "dɪˈpɑzɪt", "s": "v", "g": "e6", "mo": 10,
+    "k": "예금하다",
+    "e": "He deposited money in the bank.", "ek": "그는 은행에 돈을 예금했다." },
+
+  { "w": "potential", "p": "pəˈtɛnʃəl", "s": "n", "g": "e6", "mo": 11,
+    "k": "가능성",
+    "e": "She has great potential.", "ek": "그녀는 큰 가능성을 지녔다." },
+
+  { "w": "vision", "p": "ˈvɪʒən", "s": "n", "g": "e6", "mo": 11,
+    "k": "비전", "k2": ["시력"],
+    "e": "He has a clear vision.", "ek": "그는 뚜렷한 비전을 가지고 있다.",
+    "r": "vis", "rk": "보다" },
+
+  { "w": "pursue", "p": "pərˈsu", "s": "v", "g": "e6", "mo": 11,
+    "k": "추구하다",
+    "e": "She will pursue her dream.", "ek": "그녀는 자신의 꿈을 추구할 것이다.",
+    "r": "sequ", "rk": "따라가다" },
+
+  { "w": "destiny", "p": "ˈdɛstəni", "s": "n", "g": "e6", "mo": 11,
+    "k": "운명",
+    "e": "He believed in his destiny.", "ek": "그는 자신의 운명을 믿었다." },
+
+  { "w": "path", "p": "pæθ", "s": "n", "g": "e6", "mo": 11,
+    "k": "길", "k2": ["진로"],
+    "e": "She chose a new path.", "ek": "그녀는 새로운 길을 선택했다." },
+
+  { "w": "capable", "p": "ˈkeɪpəbəl", "s": "adj", "g": "e6", "mo": 11,
+    "k": "유능한", "k2": ["할 수 있는"],
+    "e": "He is capable of this job.", "ek": "그는 이 일을 할 수 있다.",
+    "r": "cap", "rk": "잡다" },
+
+  { "w": "aspire", "p": "əˈspaɪr", "s": "v", "g": "e6", "mo": 11,
+    "k": "열망하다",
+    "e": "She aspires to be a doctor.", "ek": "그녀는 의사가 되기를 열망한다.",
+    "r": "spir", "rk": "숨쉬다" },
+
+  { "w": "someday", "p": "ˈsʌmdeɪ", "s": "adv", "g": "e6", "mo": 11,
+    "k": "언젠가",
+    "e": "Someday I will travel far.", "ek": "언젠가 나는 멀리 여행할 것이다." },
+
+  { "w": "mind", "p": "maɪnd", "s": "n", "g": "e6", "mo": 12,
+    "k": "마음", "k2": ["생각"],
+    "e": "Keep an open mind.", "ek": "열린 마음을 가져라." }
+] }

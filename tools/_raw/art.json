@@ -1,0 +1,268 @@
+[
+ {
+  "id": "c01",
+  "name": "포포",
+  "world": "P",
+  "tier": "C",
+  "prompt": "An original cute chibi animal mascot. Oversized round head, huge sparkling eyes with white highlights, tiny limbs, soft rounded body, warm friendly smile, cheerful bouncy pose. a baby penguin with tiny flippers and a small knitted scarf. Color scheme: sky blue and cream. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c02",
+  "name": "두두",
+  "world": "P",
+  "tier": "C",
+  "prompt": "An original cute chibi animal mascot. Oversized round head, huge sparkling eyes with white highlights, tiny limbs, soft rounded body, warm friendly smile, cheerful bouncy pose. a baby dinosaur with three soft rounded back spikes and a stubby tail. Color scheme: leaf green and yellow. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c03",
+  "name": "아리",
+  "world": "P",
+  "tier": "C",
+  "prompt": "An original cute chibi animal mascot. Oversized round head, huge sparkling eyes with white highlights, tiny limbs, soft rounded body, warm friendly smile, cheerful bouncy pose. a baby fox with big fluffy tail and round eyeglasses. Color scheme: orange and white. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c04",
+  "name": "미르",
+  "world": "P",
+  "tier": "C",
+  "prompt": "An original cute chibi animal mascot. Oversized round head, huge sparkling eyes with white highlights, tiny limbs, soft rounded body, warm friendly smile, cheerful bouncy pose. a baby beaver with a flat paddle tail and a small cooking apron. Color scheme: warm pink and tan. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c05",
+  "name": "누리",
+  "world": "P",
+  "tier": "C",
+  "prompt": "An original cute chibi animal mascot. Oversized round head, huge sparkling eyes with white highlights, tiny limbs, soft rounded body, warm friendly smile, cheerful bouncy pose. a big fluffy polar bear cub with round ears and a knitted scarf. Color scheme: snow white and pale blue. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c06",
+  "name": "라라",
+  "world": "P",
+  "tier": "C",
+  "prompt": "An original cute chibi animal mascot. Oversized round head, huge sparkling eyes with white highlights, tiny limbs, soft rounded body, warm friendly smile, cheerful bouncy pose. a small round songbird with a ribbon bow on its head and a tiny music note charm. Color scheme: sunny yellow and mint. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c07",
+  "name": "쌩쌩",
+  "world": "P",
+  "tier": "C",
+  "prompt": "An original cute chibi animal mascot. Oversized round head, huge sparkling eyes with white highlights, tiny limbs, soft rounded body, warm friendly smile, cheerful bouncy pose. a tiny hummingbird with blurred fast wings and a headband. Color scheme: lime green and teal. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c08",
+  "name": "로비",
+  "world": "P",
+  "tier": "C",
+  "prompt": "An original cute chibi animal mascot. Oversized round head, huge sparkling eyes with white highlights, tiny limbs, soft rounded body, warm friendly smile, cheerful bouncy pose. a small friendly round robot with a bobbing antenna and a glowing screen face. Color scheme: silver and electric blue. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c09",
+  "name": "이든",
+  "world": "H",
+  "tier": "B",
+  "prompt": "An original young guardian-academy student, teenage, wearing a colorful modern uniform with a utility belt and short cape or shoulder guards. Confident stance, one fist raised. with short messy hair and glowing energy around both fists. Color scheme: emerald and white. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c10",
+  "name": "부리",
+  "world": "H",
+  "tier": "B",
+  "prompt": "An original young guardian-academy student, teenage, wearing a colorful modern uniform with a utility belt and short cape or shoulder guards. Confident stance, one fist raised. with a floating pose and small gravity orbs circling the hands. Color scheme: rose pink and cream. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c11",
+  "name": "강산",
+  "world": "H",
+  "tier": "B",
+  "prompt": "An original young guardian-academy student, teenage, wearing a colorful modern uniform with a utility belt and short cape or shoulder guards. Confident stance, one fist raised. with armored greaves and vents on the calves. Color scheme: cobalt and silver. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c12",
+  "name": "초록",
+  "world": "H",
+  "tier": "B",
+  "prompt": "An original young guardian-academy student, teenage, wearing a colorful modern uniform with a utility belt and short cape or shoulder guards. Confident stance, one fist raised. with a sleek swimmer's suit and webbed gloves. Color scheme: sea green and black. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c13",
+  "name": "바우",
+  "world": "H",
+  "tier": "B",
+  "prompt": "An original young guardian-academy student, teenage, wearing a colorful modern uniform with a utility belt and short cape or shoulder guards. Confident stance, one fist raised. with rocky hardened forearms and a short bristly haircut. Color scheme: crimson and grey. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c14",
+  "name": "소예",
+  "world": "H",
+  "tier": "B",
+  "prompt": "An original young guardian-academy student, teenage, wearing a colorful modern uniform with a utility belt and short cape or shoulder guards. Confident stance, one fist raised. with a long ponytail and geometric constructs forming beside one arm. Color scheme: charcoal and gold. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c15",
+  "name": "한열",
+  "world": "H",
+  "tier": "B",
+  "prompt": "An original young guardian-academy student, teenage, wearing a colorful modern uniform with a utility belt and short cape or shoulder guards. Confident stance, one fist raised. with frost on one arm and embers on the other. Color scheme: scarlet and ice white. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c16",
+  "name": "파열",
+  "world": "H",
+  "tier": "B",
+  "prompt": "An original young guardian-academy student, teenage, wearing a colorful modern uniform with a utility belt and short cape or shoulder guards. Confident stance, one fist raised. with cropped hair and large gauntlets venting sparks. Color scheme: amber and black. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c17",
+  "name": "하람",
+  "world": "K",
+  "tier": "A",
+  "prompt": "An original young swordsman in traditional East Asian dress: a plain haori over a dark uniform, hakama trousers, straw sandals, a single sword at the hip. Calm determined expression, one hand resting on the sword hilt. with a plain haori and a small ear ornament, mist swirling low at the feet. Color scheme: dark green and charcoal check.  A small glowing emblem floating above the head. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c18",
+  "name": "서리",
+  "world": "K",
+  "tier": "A",
+  "prompt": "An original young swordsman in traditional East Asian dress: a plain haori over a dark uniform, hakama trousers, straw sandals, a single sword at the hip. Calm determined expression, one hand resting on the sword hilt. in a flowing robe with a bamboo guard, gentle protective stance. Color scheme: soft pink and cream.  A small glowing emblem floating above the head. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c19",
+  "name": "벼리",
+  "world": "K",
+  "tier": "A",
+  "prompt": "An original young swordsman in traditional East Asian dress: a plain haori over a dark uniform, hakama trousers, straw sandals, a single sword at the hip. Calm determined expression, one hand resting on the sword hilt. with bright hair and a striped haori, sparks crackling at the feet. Color scheme: gold and orange triangles.  A small glowing emblem floating above the head. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c20",
+  "name": "뫼",
+  "world": "K",
+  "tier": "A",
+  "prompt": "An original young swordsman in traditional East Asian dress: a plain haori over a dark uniform, hakama trousers, straw sandals, a single sword at the hip. Calm determined expression, one hand resting on the sword hilt. wearing a fur cloak over one shoulder, twin short blades. Color scheme: indigo and beige fur.  A small glowing emblem floating above the head. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c21",
+  "name": "초하",
+  "world": "K",
+  "tier": "A",
+  "prompt": "An original young swordsman in traditional East Asian dress: a plain haori over a dark uniform, hakama trousers, straw sandals, a single sword at the hip. Calm determined expression, one hand resting on the sword hilt. with a flower hairpin and a soft plain haori, blade held low. Color scheme: lavender and butterfly pastels.  A small glowing emblem floating above the head. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c22",
+  "name": "무하",
+  "world": "K",
+  "tier": "A",
+  "prompt": "An original young swordsman in traditional East Asian dress: a plain haori over a dark uniform, hakama trousers, straw sandals, a single sword at the hip. Calm determined expression, one hand resting on the sword hilt. with pale wind-blown hair and a haori dissolving into mist at the hem. Color scheme: misty teal and white.  A small glowing emblem floating above the head. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c23",
+  "name": "유진",
+  "world": "J",
+  "tier": "S",
+  "prompt": "An original young sorcerer in a dark high-collared uniform, glowing runes drifting around the hands, faint mystical sigil on the ground. Cool composed expression, ready combat stance. with short bright hair and both fists wrapped in crackling energy. Color scheme: pink and black.  A faint radiant aura ring behind the character. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c24",
+  "name": "그림",
+  "world": "J",
+  "tier": "S",
+  "prompt": "An original young sorcerer in a dark high-collared uniform, glowing runes drifting around the hands, faint mystical sigil on the ground. Cool composed expression, ready combat stance. with spiky dark hair and shadow shapes rising at the feet. Color scheme: navy and shadow grey.  A faint radiant aura ring behind the character. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c25",
+  "name": "노아",
+  "world": "J",
+  "tier": "S",
+  "prompt": "An original young sorcerer in a dark high-collared uniform, glowing runes drifting around the hands, faint mystical sigil on the ground. Cool composed expression, ready combat stance. with a straw-hued bob and a hammer and nails held ready. Color scheme: orange and cream.  A faint radiant aura ring behind the character. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c26",
+  "name": "세라",
+  "world": "J",
+  "tier": "S",
+  "prompt": "An original young sorcerer in a dark high-collared uniform, glowing runes drifting around the hands, faint mystical sigil on the ground. Cool composed expression, ready combat stance. with a long ponytail, narrow glasses and a polearm across the back. Color scheme: moss green and black.  A faint radiant aura ring behind the character. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c27",
+  "name": "정오",
+  "world": "J",
+  "tier": "S",
+  "prompt": "An original young sorcerer in a dark high-collared uniform, glowing runes drifting around the hands, faint mystical sigil on the ground. Cool composed expression, ready combat stance. in a tailored suit and tie, blade in hand. Color scheme: sand beige and navy.  A faint radiant aura ring behind the character. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c28",
+  "name": "태산",
+  "world": "J",
+  "tier": "S",
+  "prompt": "An original young sorcerer in a dark high-collared uniform, glowing runes drifting around the hands, faint mystical sigil on the ground. Cool composed expression, ready combat stance. as a broad muscular figure mid clap, shockwave rings in the air. Color scheme: olive and tan.  A faint radiant aura ring behind the character. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c29",
+  "name": "무연",
+  "world": "H",
+  "tier": "B",
+  "prompt": "An original young guardian-academy student, teenage, wearing a colorful modern uniform with a utility belt and short cape or shoulder guards. Confident stance, one fist raised. with a long dark scarf coiling in the air and tinted goggles. Color scheme: black and pale yellow. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c30",
+  "name": "화왕",
+  "world": "H",
+  "tier": "B",
+  "prompt": "An original young guardian-academy student, teenage, wearing a colorful modern uniform with a utility belt and short cape or shoulder guards. Confident stance, one fist raised. as a tall veteran guardian wrapped in a mantle of flame. Color scheme: deep orange and ash. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c31",
+  "name": "나래",
+  "world": "H",
+  "tier": "B",
+  "prompt": "An original young guardian-academy student, teenage, wearing a colorful modern uniform with a utility belt and short cape or shoulder guards. Confident stance, one fist raised. with wide feathered wings spread behind the shoulders. Color scheme: gold and crimson. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c32",
+  "name": "큰빛",
+  "world": "H",
+  "tier": "A",
+  "prompt": "An original young guardian-academy student, teenage, wearing a colorful modern uniform with a utility belt and short cape or shoulder guards. Confident stance, one fist raised. as a broad-shouldered senior guardian with a beaming confident smile. Color scheme: royal blue and gold.  A small glowing emblem floating above the head. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c33",
+  "name": "담",
+  "world": "K",
+  "tier": "A",
+  "prompt": "An original young swordsman in traditional East Asian dress: a plain haori over a dark uniform, hakama trousers, straw sandals, a single sword at the hip. Calm determined expression, one hand resting on the sword hilt. with a two-tone haori, water ripples underfoot. Color scheme: deep red and slate geometric.  A small glowing emblem floating above the head. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c34",
+  "name": "홍염",
+  "world": "K",
+  "tier": "A",
+  "prompt": "An original young swordsman in traditional East Asian dress: a plain haori over a dark uniform, hakama trousers, straw sandals, a single sword at the hip. Calm determined expression, one hand resting on the sword hilt. with swept-back hair and a warm gradient haori, blazing aura. Color scheme: flame orange and yellow.  A small glowing emblem floating above the head. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c35",
+  "name": "야귀",
+  "world": "K",
+  "tier": "A",
+  "prompt": "An original young swordsman in traditional East Asian dress: a plain haori over a dark uniform, hakama trousers, straw sandals, a single sword at the hip. Calm determined expression, one hand resting on the sword hilt. as a pale imposing figure in a long dark coat. Color scheme: black and blood red.  A small glowing emblem floating above the head. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c36",
+  "name": "혼귀",
+  "world": "J",
+  "tier": "S",
+  "prompt": "An original young sorcerer in a dark high-collared uniform, glowing runes drifting around the hands, faint mystical sigil on the ground. Cool composed expression, ready combat stance. with pale cracked-porcelain skin and an unsettling calm smile. Color scheme: ash grey and sickly blue.  A faint radiant aura ring behind the character. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c37",
+  "name": "무한",
+  "world": "J",
+  "tier": "S",
+  "prompt": "An original young sorcerer in a dark high-collared uniform, glowing runes drifting around the hands, faint mystical sigil on the ground. Cool composed expression, ready combat stance. with white hair and a dark cloth over the eyes, glowing orbs orbiting. Color scheme: white and deep indigo.  A faint radiant aura ring behind the character. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ },
+ {
+  "id": "c38",
+  "name": "겁왕",
+  "world": "J",
+  "tier": "S",
+  "prompt": "An original young sorcerer in a dark high-collared uniform, glowing runes drifting around the hands, faint mystical sigil on the ground. Cool composed expression, ready combat stance. as an ancient sorcerer king covered in dark markings. Color scheme: charcoal and crimson tattoos.  A faint radiant aura ring behind the character. Flat vector illustration for a children's app. Clean bold dark outlines, bright saturated colors, simple cel shading, no gradients, no photorealism. Full body, centered, standing, facing the viewer, friendly readable silhouette. Plain flat white background, generous even margin. No text, no letters, no numbers, no watermark, no logo, no border."
+ }
+]
